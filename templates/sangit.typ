@@ -14,15 +14,21 @@
 
 // Octave marks for a note: a dot above for tār saptak (high), a dot below for
 // mandra saptak (low). The dot is drawn, not a diacritic, so it stays visible
-// and does not depend on the font. Usage: #high[S], #low[N]
+// and does not depend on the font. It sits the same distance from the letter's
+// outline on either side. Usage: #high[S], #low[N]
 #let octave-dot(note, above: true) = context {
-  let w = measure(note).width
-  box(width: w, {
+  let radius = 0.13em
+  let gap = 0.2em
+  // Distance from the baseline to the given top or bottom edge of the note
+  let rise(edge) = measure(text(top-edge: edge, bottom-edge: "baseline", note)).height
+  let drop(edge) = measure(text(top-edge: "baseline", bottom-edge: edge, note)).height
+  let baseline = rise(text.top-edge)
+  box(width: measure(note).width, {
     note
     place(
-      if above { top + center } else { bottom + center },
-      dy: if above { -0.52em } else { 0.42em },
-      circle(radius: 0.13em, fill: text.fill, stroke: none),
+      top + center,
+      dy: if above { baseline - rise("bounds") - gap - 2 * radius } else { baseline + drop("bounds") + gap },
+      circle(radius: radius, fill: text.fill, stroke: none),
     )
   })
 }
