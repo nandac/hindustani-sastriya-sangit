@@ -1,26 +1,19 @@
-#import "templates/pronunciation-template.typ": pronunciation
-#show: pronunciation
-
-#pagebreak(weak: true)
-
-// Appendix numbering: "Appendix A" for level 1, no numbers for sub-headings.
-#set heading(supplement: none, numbering: (..n) => if n.pos().len() == 1 { "Appendix " + numbering("A", n.at(0)) })
+#import "templates/index.typ": idx
+// The pronunciation tables have four centred columns, full width like the other tables
+#set table(columns: (1fr, 1fr, 1.4fr, 1.4fr), align: center)
 
 = Pronunciation Guide <pronunciation-appendix>
 
 == Transliteration Standard
 
-To help Hindustani music students accurately pronounce words in Hindi and Sanskrit we have adopted the #link("https://en.wikipedia.org/wiki/ISO_15919")[ISO 15919] standard for transliteration. Although various transliteration schemes exist, ISO 15919 is the most effective for uniform representation of Indic scripts.
+To help Hindustani music students accurately pronounce words in Hindi and Sanskrit we have adopted the #link("https://en.wikipedia.org/wiki/ISO_15919")[ISO 15919] standard for transliteration#idx("Transliteration")#idx("ISO 15919"). Although various transliteration schemes exist, ISO 15919 is the most effective for uniform representation of Indic scripts.
 
-The ISO 15919 standard does closely follow the #link("https://en.wikipedia.org/wiki/International_Alphabet_of_Sanskrit_Transliteration")[International Alphabet of Sanskrit Transliteration (IAST)] but differs in the following ways to support all Indic languages:
+The ISO 15919 standard does closely follow the #link("https://en.wikipedia.org/wiki/International_Alphabet_of_Sanskrit_Transliteration")[International Alphabet of Sanskrit Transliteration (IAST)] but differs#idx("IAST")#idx("Anusvāra") in the following ways to support all Indic languages:
 
 #table(
   columns: 3,
-  inset: 10pt,
   align: (x, _) => if x == 2 { left } else { center },
-  table.hline(stroke: gray),
-  table.header([*IAST*], [*ISO 15919*], [*Comment*]),
-  table.hline(stroke: gray),
+  table.header([IAST], [ISO 15919], [Comment]),
   [e], [ē], [To distinguish between long and short _e_ in Indic languages, _e_ now represents the short _e_.],
   [o], [ō], [To	distinguish between long and short _o_ in Indic languages, _o_ now represents the short _o_.],
   [ṃ], [ṁ], [Representation of the anusvāra in Sanskrit indicating nasalization or a nasal sound in the pronunciation of a syllable.],
@@ -30,7 +23,7 @@ The following tables provide pronunciation guides for the vowels and consonants 
 
 + Shows the ISO 15919 representation of the sound.
 
-+ Provides the corresponding Dēvanāgari character.
++ Provides the corresponding Dēvanāgari#idx("Dēvanāgari") character.
 
 + Provides an English example for approximate pronunciation when possible.
 
@@ -39,9 +32,7 @@ The following tables provide pronunciation guides for the vowels and consonants 
 == Vowel Pronunciation Table
 
 #table(
-  table.hline(stroke: gray),
-  table.header([*ISO 15919*], [*Dēvanāgari*], [*English*], [*Sanskrit*]),
-  table.hline(stroke: gray),
+  table.header([ISO 15919], [Dēvanāgari], [English], [Sanskrit]),
   [a], [अ], [a in agree], [a in aruṇa],
   [ā], [आ], [a in father], [ā in mātā],
   [i], [इ], [i in bit], [i in śiva],
@@ -62,9 +53,7 @@ The following tables provide pronunciation guides for the vowels and consonants 
 == Consonant Pronunciation Table
 
 #table(
-  table.hline(stroke: gray),
-  table.header([*ISO 15919*], [*Dēvanāgari*], [*English*], [*Sanskrit*]),
-  table.hline(stroke: gray),
+  table.header([ISO 15919], [Dēvanāgari], [English], [Sanskrit]),
     [k], [क], [c in scope], [k in karma],
     [kh], [ख], [k in kite], [kh in sukha],
     [g], [ग], [g in game], [g in gaṅgā],
