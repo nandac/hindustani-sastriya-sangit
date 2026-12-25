@@ -73,7 +73,7 @@
   place(center + horizon, rect(width: 100% - 2cm, height: 100% - 2cm, stroke: 0.5pt + gold.transparentize(40%)))
 }
 
-#let cover(subtitle: none) = context {
+#let cover(subtitle: none, edition: none) = context {
   set page(
     header: none,
     footer: none,
@@ -104,5 +104,11 @@
     line(length: 100%, stroke: 1pt + gold)
   }))
 
-  place(bottom + center, dy: -0.4cm, text(size: 14pt)[#states.author.get()])
+  place(bottom + center, dy: -0.4cm, {
+    if edition != none {
+      text(size: 11pt, tracking: 2pt, fill: gold)[#upper(edition)]
+      v(0.6em)
+    }
+    text(size: 14pt)[#states.author.get()]
+  })
 }

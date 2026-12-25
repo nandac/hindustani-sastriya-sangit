@@ -3,6 +3,8 @@
 
 = Before We Begin
 
+== The Origins of Music
+
 == Positioning of Notes (Swar Stān)
 
 Hindustani music uses a movable tonic system therefore the starting note _Sa_#idx("Sā (Ṣaḍja)") is based on the pitch of the singer and the remaining 11 semitones (_swar_)#idx("Swar")#idx("Swar Stān") are positioned relative to this starting note in sequence across an octave (_saptak_)#idx("Saptak").

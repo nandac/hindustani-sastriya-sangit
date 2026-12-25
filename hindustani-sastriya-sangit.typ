@@ -12,7 +12,7 @@
 
 #show: bookly.with(
   title: "Hindustānī Śāstrīya Saṅgīt",
-  author: "Nandakumar Chandrasekhar",
+  author: "Nandakumar Chandrasekhar & Kedar Karat",
   theme: classic,
   colors: (primary: primary),
   tufte: false,
@@ -20,7 +20,10 @@
   // (set open-right to true for double-sided printing)
   config-options: default-config-options + (open-right: false),
   fonts: default-fonts,
-  title-page: cover(subtitle: "Hindustani Classical Music"),
+  title-page: cover(
+    subtitle: "Hindustani Classical Music",
+    edition: "First Edition"
+  ),
 )
 
 // 20 mm margins on every page after the cover
@@ -51,18 +54,13 @@
 #show: main-matter
 #show: chapter-pages
 
-// Only chapters are numbered; sections and subsections are not
-#show heading.where(level: 2): set heading(numbering: none)
-#show heading.where(level: 3): set heading(numbering: none)
-
 #include "before-we-begin/before-we-begin.typ"
 #include "alankar/00-alankar.typ"
+#include "sloka/00-sloka.typ"
 
 // Appendix
 #show: appendix
 #show: chapter-pages
-#show heading.where(level: 2): set heading(numbering: none)
-#show heading.where(level: 3): set heading(numbering: none)
 
 #include "pronunciation.typ"
 #include "glossary.typ"

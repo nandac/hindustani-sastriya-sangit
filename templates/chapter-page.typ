@@ -2,9 +2,14 @@
 // a coloured number box above the title, centred, with no header or footer.
 // The page is still counted, and the real heading is kept (hidden) so the
 // contents, running headers and cross-references keep working.
+// Headings below chapter level are left unnumbered.
 #import "@preview/bookly:5.3.1": states
 
 #let chapter-pages(doc) = {
+  // Only chapters are numbered; sections and subsections are not
+  show heading.where(level: 2): set heading(numbering: none)
+  show heading.where(level: 3): set heading(numbering: none)
+
   show heading.where(level: 1): it => {
     if it.numbering == none { return it }
 
