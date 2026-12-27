@@ -2,15 +2,16 @@
 // the seven natural notes in the middle, and the author(s) at the bottom, over a full-page gradient built from the accent colour.
 #import "@preview/bookly:5.3.1": states
 #import "colors.typ": primary
+#import "sangit.typ": high
 
-// Ascending (ārōha) then descending (avarōha) natural (śuddha) notes, Sa to upper Sa and back.
-#let swar = ("Sa", "Re", "Ga", "Ma", "Pa", "Dha", "Ni", "Sa")
-#let staircase-notes = swar + swar.slice(0, -1).rev()
+// Ascending (ārōha) then descending (avarōha) natural (śuddha) notes, Sā to upper Sā and back.
+#let svar = ("Sā", "Rē", "Ga", "Ma", "Pa", "Dha", "Ni", "Sā")
+#let staircase-notes = svar + svar.slice(0, -1).rev()
 
-// One colour per note; the upper Sa and the descending bars reuse their note's colour.
-#let swar-colors = (
-  Sa: rgb("#ef5350"),
-  Re: rgb("#ff9800"),
+// One colour per note; the upper Sā and the descending bars reuse their note's colour.
+#let svar-colors = (
+  Sā: rgb("#ef5350"),
+  Rē: rgb("#ff9800"),
   Ga: rgb("#ffd54f"),
   Ma: rgb("#9ccc65"),
   Pa: rgb("#4dd0e1"),
@@ -20,7 +21,7 @@
 
 #let staircase(unit: 0.8cm) = {
   let n = staircase-notes.len()
-  // Step height: 1, 2, … 8 up to the upper Sa, then back down to 1.
+  // Step height: 1, 2, … 8 up to the upper Sā, then back down to 1.
   let level(i) = calc.min(i, n - 1 - i) + 1
   grid(
     columns: (1fr,) * n,
@@ -33,12 +34,12 @@
         radius: (top: 3pt),
         // Light at the top of each bar, deepening towards the base.
         fill: {
-          let c = swar-colors.at(note)
+          let c = svar-colors.at(note)
           gradient.linear(c.lighten(25%), c.darken(20%), angle: 90deg)
         },
-        inset: (top: 5pt),
-        // The upper Sa (the peak) carries the dot above that marks the higher octave.
-        align(top + center, text(size: 9pt, fill: if note in ("Sa", "Dha", "Ni") { white } else { primary.darken(60%) }, weight: "bold", if i == swar.len() - 1 { "Ṡa" } else { note })),
+        inset: (top: 7pt),
+        // The upper Sā (the peak) carries the dot above that marks the higher octave.
+        align(top + center, text(size: 9pt, fill: if note in ("Sā", "Dha", "Ni") { white } else { primary.darken(60%) }, weight: "bold", if i == svar.len() - 1 { [#high[S]ā] } else { note })),
       )
     }),
   )

@@ -17,13 +17,14 @@ The ISO 15919 standard does closely follow the #link("https://en.wikipedia.org/w
   [e], [ē], [To distinguish between long and short _e_ in Indic languages, _e_ now represents the short _e_.],
   [o], [ō], [To	distinguish between long and short _o_ in Indic languages, _o_ now represents the short _o_.],
   [ṃ], [ṁ], [Representation of the anusvāra in Sanskrit indicating nasalization or a nasal sound in the pronunciation of a syllable.],
+  [ṛ], [r̥], [The vowel ऋ takes a ring below, because _ṛ_ now represents the consonant ड़.],
 )
 
 The following tables provide pronunciation guides for the vowels and consonants used in this book, with examples for each sound from both English and Sanskrit where available. Here is a key to the table columns:
 
 + Shows the ISO 15919 representation of the sound.
 
-+ Provides the corresponding Dēvanāgari#idx("Dēvanāgari") character.
++ Provides the corresponding Dēvanāgarī#idx("Dēvanāgarī") character.
 
 + Provides an English example for approximate pronunciation when possible.
 
@@ -32,7 +33,7 @@ The following tables provide pronunciation guides for the vowels and consonants 
 == Vowel Pronunciation Table
 
 #table(
-  table.header([ISO 15919], [Dēvanāgari], [English], [Sanskrit]),
+  table.header([ISO 15919], [Dēvanāgarī], [English], [Sanskrit]),
   [a], [अ], [a in agree], [a in aruṇa],
   [ā], [आ], [a in father], [ā in mātā],
   [i], [इ], [i in bit], [i in śiva],
@@ -47,13 +48,13 @@ The following tables provide pronunciation guides for the vowels and consonants 
   [au], [औ], [ow in cow], [au in mauna],
   [ṁ], [अं], [ṁ in haṁsa], [-],
   [ḥ], [अः], [ḥ in duḥkha], [-],
-  [ṛ], [ऋ], [ṛ in ṛṣi], [-],
+  [r̥], [ऋ], [r̥ in r̥ṣi], [-],
 )
 
 == Consonant Pronunciation Table
 
 #table(
-  table.header([ISO 15919], [Dēvanāgari], [English], [Sanskrit]),
+  table.header([ISO 15919], [Dēvanāgarī], [English], [Sanskrit]),
     [k], [क], [c in scope], [k in karma],
     [kh], [ख], [k in kite], [kh in sukha],
     [g], [ग], [g in game], [g in gaṅgā],
@@ -68,6 +69,7 @@ The following tables provide pronunciation guides for the vowels and consonants 
     [ṭh], [ठ], [t in starch], [ṭh in pāṭha],
     [ḍ], [ड], [d in muddy], [ḍ in aṇḍa],
     [ḍh], [ढ], [dh in madhouse], [ḍh in mūḍha],
+    [ṛ], [ड़], [-], [ṛ in mukhṛā (Hindi)],
     [ṇ], [ण], [-], [ṇ in rāmāyaṇa],
     [t], [त], [th in month], [t in gāyatrī],
     [th], [थ], [-], [th in artha],

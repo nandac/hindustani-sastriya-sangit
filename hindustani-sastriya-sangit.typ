@@ -12,7 +12,7 @@
 
 #show: bookly.with(
   title: "Hindustānī Śāstrīya Saṅgīt",
-  author: "Nandakumar Chandrasekhar & Kedar Karat",
+  author: "Sri Kedar Karat & Nandakumar Chandrasekhar",
   theme: classic,
   colors: (primary: primary),
   tufte: false,
@@ -36,7 +36,7 @@
 #show link: set text(fill: blue)
 #show ref: set text(fill: blue)
 
-// Shared look for every table (accent-coloured header, no borders)
+// Shared look for every table (cream header, brown text)
 #show: table-style
 
 // Front matter (roman page numbers): dedication, preface, note on transliteration, then contents
@@ -54,9 +54,10 @@
 #show: main-matter
 #show: chapter-pages
 
-#include "before-we-begin/before-we-begin.typ"
-#include "alankar/00-alankar.typ"
-#include "sloka/00-sloka.typ"
+#include "01-before-we-begin/01-before-we-begin.typ"
+#include "02-alankar/01-alankar.typ"
+#include "03-sloka/01-sloka.typ"
+#include "04-bhajan/01-bhajan.typ"
 
 // Appendix
 #show: appendix

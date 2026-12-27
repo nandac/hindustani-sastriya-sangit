@@ -1,0 +1,4 @@
+{
+  // Analyse every file as part of the book, so cross-file links resolve
+  "tinymist.typstExtraArgs": ["hindustani-sastriya-sangit.typ"]
+}

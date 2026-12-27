@@ -1,13 +1,10 @@
 #import "../templates/index.typ": idx
 #import "../templates/table-style.typ": header-fill
+#import "../templates/sangit.typ": komal, tivra, high
 
-= Before We Begin
+== Positioning of Notes (Svar Sthān)
 
-== The Origins of Music
-
-== Positioning of Notes (Swar Stān)
-
-Hindustani music uses a movable tonic system therefore the starting note _Sa_#idx("Sā (Ṣaḍja)") is based on the pitch of the singer and the remaining 11 semitones (_swar_)#idx("Swar")#idx("Swar Stān") are positioned relative to this starting note in sequence across an octave (_saptak_)#idx("Saptak").
+Hindustani music uses a movable tonic system therefore the starting note _Sā_#idx("Sā (Ṣaḍja)") is based on the pitch of the singer and the remaining 11 semitones (_svar_)#idx("Svar")#idx("Svar Sthān") are positioned relative to this starting note in sequence across an octave (_saptak_)#idx("Saptak").
 
 // Single source of truth for both the table and the diagram below.
 #let styles = (
@@ -19,22 +16,22 @@ Hindustani music uses a movable tonic system therefore the starting note _Sa_#id
 
 #let notes = (
   (pos: 1,  name: [Ṣaḍja],   short: [Sā],  sym: [S], type: "acala"),
-  (pos: 2,  name: [Ṛṣabh],   short: [Re],  sym: [r], type: "komal"),
-  (pos: 3,  name: [Ṛṣabh],   short: [Re],  sym: [R], type: "suddha"),
-  (pos: 4,  name: [Gāndhār], short: [Ga],  sym: [g], type: "komal"),
+  (pos: 2,  name: [R̥ṣabh],   short: [Rē],  sym: komal("R"), type: "komal"),
+  (pos: 3,  name: [R̥ṣabh],   short: [Rē],  sym: [R], type: "suddha"),
+  (pos: 4,  name: [Gāndhār], short: [Ga],  sym: komal("G"), type: "komal"),
   (pos: 5,  name: [Gāndhār], short: [Ga],  sym: [G], type: "suddha"),
-  (pos: 6,  name: [Madhyam], short: [Ma],  sym: [m], type: "suddha"),
-  (pos: 7,  name: [Madhyam], short: [Ma],  sym: [M], type: "tivra"),
+  (pos: 6,  name: [Madhyam], short: [Ma],  sym: [M], type: "suddha"),
+  (pos: 7,  name: [Madhyam], short: [Ma],  sym: tivra("M"), type: "tivra"),
   (pos: 8,  name: [Pañcam],  short: [Pa],  sym: [P], type: "acala"),
-  (pos: 9,  name: [Dhaivat], short: [Dha], sym: [d], type: "komal"),
+  (pos: 9,  name: [Dhaivat], short: [Dha], sym: komal("D"), type: "komal"),
   (pos: 10, name: [Dhaivat], short: [Dha], sym: [D], type: "suddha"),
-  (pos: 11, name: [Niṣād],   short: [Ni],  sym: [n], type: "komal"),
+  (pos: 11, name: [Niṣād],   short: [Ni],  sym: komal("N"), type: "komal"),
   (pos: 12, name: [Niṣād],   short: [Ni],  sym: [N], type: "suddha"),
 )
 
-#idx("Acala")#idx("Śuddha")#idx("Komal")#idx("Tīvra")#idx("Ṛṣabh (Re)")#idx("Gāndhār (Ga)")#idx("Madhyam (Ma)")#idx("Pañcam (Pa)")#idx("Dhaivat (Dha)")#idx("Niṣād (Ni)")
+#idx("Acala")#idx("Śuddha")#idx("Komal")#idx("Tīvra")#idx("R̥ṣabh (Rē)")#idx("Gāndhār (Ga)")#idx("Madhyam (Ma)")#idx("Pañcam (Pa)")#idx("Dhaivat (Dha)")#idx("Niṣād (Ni)")
 #figure(
-  caption: [The twelve notes (_swar_) of the octave, with their positions, types and notation symbols.],
+  caption: [The twelve notes (_svar_) of the octave, with their positions, types and notation symbols.],
 )[#table(
   columns: (auto, 1fr, auto, 1fr, auto),
   align: (center, left, center, left, center),
@@ -51,8 +48,8 @@ Hindustani music uses a movable tonic system therefore the starting note _Sa_#id
   )).flatten(),
 )]
 
-// Ascending Sa..Ni, the upper Sa (Ṡ) at the peak, then back down again.
-#let climb = notes + ((pos: 13, name: [Ṣaḍja], short: [Sā], sym: [Ṡ], type: "acala"),) + notes.rev()
+// Ascending Sā..Ni, the upper Sā (Ṡ) at the peak, then back down again.
+#let climb = notes + ((pos: 13, name: [Ṣaḍja], short: [Sā], sym: high[S], type: "acala"),) + notes.rev()
 #let count = climb.len()
 #let bar-base = 20pt
 #let bar-step = 7pt
@@ -60,8 +57,8 @@ Hindustani music uses a movable tonic system therefore the starting note _Sa_#id
 #figure(
   kind: image,
   supplement: [Figure],
-  alt: "A bar chart of the octave: bars rise from Sa to the upper Sa and fall back to Sa, one per note, colored by note type: Acala, Komal, Śuddha or Tīvra.",
-  caption: [The notes of the octave rising from _Sa_ to the upper _Sa_ and descending again, colored by note type.],
+  alt: "A bar chart of the octave: bars rise from Sā to the upper Sā and fall back to Sā, one per note, colored by note type: Acala, Komal, Śuddha or Tīvra.",
+  caption: [The notes of the octave rising from _Sā_ to the upper _Sā_ and descending again, colored by note type.],
 )[#block(breakable: false)[
   #align(center)[
     #stack(spacing: 0pt, grid(
@@ -73,7 +70,7 @@ Hindustani music uses a movable tonic system therefore the starting note _Sa_#id
         block(
           width: 100%,
           height: bar-base + (n.pos - 1) * bar-step,
-          inset: (x: 0.5pt, y: 2pt),
+          inset: (x: 0.5pt, top: 6pt, bottom: 2pt),  // room for the tick and octave dot
           radius: (top: 2pt),
           fill: s.fill,
           stroke: 0.6pt + s.stroke,
@@ -115,21 +112,21 @@ The seven notes carry old Sanskrit names. The explanations below are the traditi
   align: left,
   table.header([*Note*], [*Meaning*], [*Explanation*]),
   [Ṣaḍja], [Born of six], [Produced by six organs of speech: the nose, throat, chest, palate, tongue and teeth. It is also explained as the note that gives birth to the other six.],
-  [Ṛṣabh], [Bull; also eminent or best], [Said to rise with the force of a bull, or to resemble its bellow.],
+  [R̥ṣabh], [Bull; also eminent or best], [Said to rise with the force of a bull, or to resemble its bellow.],
   [Gāndhār], [Of Gandhāra, or bearer of fragrance], [Explained as carrying the fragrance of melody or as pleasing the Gandharvas, the celestial musicians. Many historians instead trace it to the ancient region of Gandhāra.],
   [Madhyam], [Middle], [The midpoint of the seven notes, with three below it and three above.],
-  [Pañcam], [Fifth], [The fifth note ascending from _Sa_.],
+  [Pañcam], [Fifth], [The fifth note ascending from _Sā_.],
   [Dhaivat], [Relating to wisdom], [Traditionally linked to the wise, who appreciate it. Its original derivation is uncertain.],
-  [Niṣād], [Sitting down], [The note in which the others come to rest, ending the cycle before the upper _Sa_. Some also link it to the ancient Niṣāda people.],
+  [Niṣād], [Sitting down], [The note in which the others come to rest, ending the cycle before the upper _Sā_. Some also link it to the ancient Niṣāda people.],
 )]
 ]
 
 == Reading the Notation
 
-In the notation, a capital letter stands for a śuddha or acala note and a small letter for a komal note, while the tīvra _Ma_ is written M and the śuddha _Ma_ m. A dot above a note places it in the upper octave#idx("Tār saptak") and a dot below in the lower#idx("Mandra saptak"). A single bar separates sections#idx("Vibhāg") of a line, and a double bar marks its end.
+In the notation, a plain capital letter stands for a śuddha or acala note. A komal note is underlined, as in #komal[R], and the tīvra _Ma_ carries a short vertical mark above it: #tivra[M]. A dot above a note places it in the upper octave#idx("Tār saptak") and a dot below in the lower#idx("Mandra saptak"). A single bar separates sections#idx("Aṅg") of a line, and a double bar marks its end.
 
 == How to Practise
 
-Begin by choosing a comfortable pitch for _Sa_. All the other notes are placed in relation to it, so it pays to sound a drone, such as a tānpurā#idx("Tānpurā"), and to keep returning to _Sa_ until you can find it with confidence.
+Begin by choosing a comfortable pitch for _Sā_. All the other notes are placed in relation to it, so it pays to sound a drone, such as a tānpūrā#idx("Tānpūrā"), and to keep returning to _Sā_ until you can find it with confidence.
 
 Practise each exercise slowly at first. Aim for every note to be clear and in tune before you increase the speed. Sing the names of the notes as you go, and once a pattern is secure, try it on the open vowel _ā_, a practice called _ākār_#idx("Ākār"). A short practice every day will serve you better than a long one now and then.

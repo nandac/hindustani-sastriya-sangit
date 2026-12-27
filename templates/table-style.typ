@@ -1,21 +1,25 @@
-#import "colors.typ": primary
+#import "colors.typ": band, ink
 
 // Fill for a table's header row (use it in tables that supply their own row fills).
-#let header-fill = primary
+#let header-fill = band
 
-// Book-wide table style: accent-coloured header with small white bold text,
-// no borders, and tables centred on the page. Applied once in the entry file.
+// Book-wide table style: cream header with small bold brown text over a
+// thin brown rule, no other borders, and tables centred on the page unless they ask otherwise. Applied once in the entry file.
 #let table-style(doc) = {
   set table(
-    stroke: none,
+    stroke: (_, y) => if y == 0 { (bottom: 0.8pt + ink) },
     inset: 6pt,
     fill: (_, y) => if y == 0 { header-fill },
   )
 
-  show table.cell.where(y: 0): set text(size: 9.5pt, fill: white)
+  show table.cell.where(y: 0): set text(size: 11pt, fill: ink, weight: "bold")
   show table.cell.where(y: 0): set strong(delta: 0)
 
-  show table: tbl => align(center, tbl)
+  // A table that sets `align: left` sits at the left margin instead.
+  show table: tbl => align(
+    if tbl.at("align", default: auto) == left { left } else { center },
+    tbl,
+  )
 
   doc
 }
