@@ -4,7 +4,7 @@
 
 == Positioning of Notes (Svar Sthān)
 
-Hindustani music uses a movable tonic system therefore the starting note _Sā_#idx("Sā (Ṣaḍja)") is based on the pitch of the singer and the remaining 11 semitones (_svar_)#idx("Svar")#idx("Svar Sthān") are positioned relative to this starting note in sequence across an octave (_saptak_)#idx("Saptak").
+Hindustani music uses a movable tonic system therefore the starting note Sā#idx("Sā (Ṣaḍja)") is based on the pitch of the singer and the remaining 11 semitones (_svar_)#idx("Svar")#idx("Svar Sthān") are positioned relative to this starting note in sequence across an octave (_saptak_)#idx("Saptak").
 
 // Single source of truth for both the table and the diagram below.
 #let styles = (
@@ -31,7 +31,7 @@ Hindustani music uses a movable tonic system therefore the starting note _Sā_#i
 
 #idx("Acala")#idx("Śuddha")#idx("Komal")#idx("Tīvra")#idx("R̥ṣabh (Rē)")#idx("Gāndhār (Ga)")#idx("Madhyam (Ma)")#idx("Pañcam (Pa)")#idx("Dhaivat (Dha)")#idx("Niṣād (Ni)")
 #figure(
-  caption: [The twelve notes (_svar_) of the octave, with their positions, types and notation symbols.],
+  caption: [The twelve notes (svar) of the octave, with their positions, types and notation symbols.],
 )[#table(
   columns: (auto, 1fr, auto, 1fr, auto),
   align: (center, left, center, left, center),
@@ -58,7 +58,7 @@ Hindustani music uses a movable tonic system therefore the starting note _Sā_#i
   kind: image,
   supplement: [Figure],
   alt: "A bar chart of the octave: bars rise from Sā to the upper Sā and fall back to Sā, one per note, colored by note type: Acala, Komal, Śuddha or Tīvra.",
-  caption: [The notes of the octave rising from _Sā_ to the upper _Sā_ and descending again, colored by note type.],
+  caption: [The notes of the octave rising from Sā to the upper Sā and descending again, colored by note type.],
 )[#block(breakable: false)[
   #align(center)[
     #stack(spacing: 0pt, grid(
@@ -115,18 +115,18 @@ The seven notes carry old Sanskrit names. The explanations below are the traditi
   [R̥ṣabh], [Bull; also eminent or best], [Said to rise with the force of a bull, or to resemble its bellow.],
   [Gāndhār], [Of Gandhāra, or bearer of fragrance], [Explained as carrying the fragrance of melody or as pleasing the Gandharvas, the celestial musicians. Many historians instead trace it to the ancient region of Gandhāra.],
   [Madhyam], [Middle], [The midpoint of the seven notes, with three below it and three above.],
-  [Pañcam], [Fifth], [The fifth note ascending from _Sā_.],
+  [Pañcam], [Fifth], [The fifth note ascending from Sā.],
   [Dhaivat], [Relating to wisdom], [Traditionally linked to the wise, who appreciate it. Its original derivation is uncertain.],
-  [Niṣād], [Sitting down], [The note in which the others come to rest, ending the cycle before the upper _Sā_. Some also link it to the ancient Niṣāda people.],
+  [Niṣād], [Sitting down], [The note in which the others come to rest, ending the cycle before the upper Sā. Some also link it to the ancient Niṣāda people.],
 )]
 ]
 
 == Reading the Notation
 
-In the notation, a plain capital letter stands for a śuddha or acala note. A komal note is underlined, as in #komal[R], and the tīvra _Ma_ carries a short vertical mark above it: #tivra[M]. A dot above a note places it in the upper octave#idx("Tār saptak") and a dot below in the lower#idx("Mandra saptak"). A single bar separates sections#idx("Aṅg") of a line, and a double bar marks its end.
+In the notation, a plain capital letter stands for a śuddha or acala note. A komal note is underlined, as in #komal[R], and the tīvra Ma carries a short vertical mark above it: #tivra[M]. A dot above a note places it in the upper octave#idx("Tār saptak") and a dot below in the lower#idx("Mandra saptak"). A single bar separates sections#idx("Aṅg") of a line, and a double bar marks its end.
 
 == How to Practise
 
-Begin by choosing a comfortable pitch for _Sā_. All the other notes are placed in relation to it, so it pays to sound a drone, such as a tānpūrā#idx("Tānpūrā"), and to keep returning to _Sā_ until you can find it with confidence.
+Begin by choosing a comfortable pitch for Sā. All the other notes are placed in relation to it, so it pays to sound a drone, such as a tānpūrā#idx("Tānpūrā"), and to keep returning to Sā until you can find it with confidence.
 
 Practise each exercise slowly at first. Aim for every note to be clear and in tune before you increase the speed. Sing the names of the notes as you go, and once a pattern is secure, try it on the open vowel _ā_, a practice called _ākār_#idx("Ākār"). A short practice every day will serve you better than a long one now and then.
