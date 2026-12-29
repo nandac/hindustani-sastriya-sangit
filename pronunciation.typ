@@ -6,7 +6,7 @@
 
 == Transliteration Standard
 
-To help Hindustani music students accurately pronounce words in Hindi and Sanskrit we have adopted the #link("https://en.wikipedia.org/wiki/ISO_15919")[ISO 15919] standard for transliteration#idx("Transliteration")#idx("ISO 15919"). Although various transliteration schemes exist, ISO 15919 is the most effective for uniform representation of Indic scripts.
+To help Hindustani music students accurately pronounce words in Hindi and Sanskrit, this book adopts the #link("https://en.wikipedia.org/wiki/ISO_15919")[ISO 15919] standard for transliteration#idx("Transliteration")#idx("ISO 15919"). Although various transliteration schemes exist, ISO 15919 is the most effective for uniform representation of Indic scripts.
 
 The ISO 15919 standard does closely follow the #link("https://en.wikipedia.org/wiki/International_Alphabet_of_Sanskrit_Transliteration")[International Alphabet of Sanskrit Transliteration (IAST)] but differs#idx("IAST")#idx("Anusvāra") in the following ways to support all Indic languages:
 

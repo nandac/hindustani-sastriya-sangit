@@ -4,7 +4,7 @@
 
 == Positioning of Notes (Svar Sthān)
 
-Hindustani music uses a movable tonic system therefore the starting note Sā#idx("Sā (Ṣaḍja)") is based on the pitch of the singer and the remaining 11 semitones (_svar_)#idx("Svar")#idx("Svar Sthān") are positioned relative to this starting note in sequence across an octave (_saptak_)#idx("Saptak").
+Hindustani music uses a movable tonic system therefore the starting note Sā#idx("Sā (Ṣaḍj)") is based on the pitch of the singer and the remaining 11 semitones (_svar_)#idx("Svar")#idx("Svar Sthān") are positioned relative to this starting note in sequence across an octave (_saptak_)#idx("Saptak").
 
 // Single source of truth for both the table and the diagram below.
 #let styles = (
@@ -15,7 +15,7 @@ Hindustani music uses a movable tonic system therefore the starting note Sā#idx
 )
 
 #let notes = (
-  (pos: 1,  name: [Ṣaḍja],   short: [Sā],  sym: [S], type: "acala"),
+  (pos: 1,  name: [Ṣaḍj],   short: [Sā],  sym: [S], type: "acala"),
   (pos: 2,  name: [R̥ṣabh],   short: [Rē],  sym: komal("R"), type: "komal"),
   (pos: 3,  name: [R̥ṣabh],   short: [Rē],  sym: [R], type: "suddha"),
   (pos: 4,  name: [Gāndhār], short: [Ga],  sym: komal("G"), type: "komal"),
@@ -49,7 +49,7 @@ Hindustani music uses a movable tonic system therefore the starting note Sā#idx
 )]
 
 // Ascending Sā..Ni, the upper Sā (Ṡ) at the peak, then back down again.
-#let climb = notes + ((pos: 13, name: [Ṣaḍja], short: [Sā], sym: high[S], type: "acala"),) + notes.rev()
+#let climb = notes + ((pos: 13, name: [Ṣaḍj], short: [Sā], sym: high[S], type: "acala"),) + notes.rev()
 #let count = climb.len()
 #let bar-base = 20pt
 #let bar-step = 7pt
@@ -96,37 +96,6 @@ Hindustani music uses a movable tonic system therefore the starting note Sā#idx
   ]
 ]]
 
-#block(breakable: false)[
-== What the Names Mean
-
-The seven notes carry old Sanskrit names. The explanations below are the traditional ones; where the origin of a name is uncertain or disputed, the table says so.
-
-#figure(
-  caption: [The meanings of the names of the seven notes.],
-)[
-// No hyphenation or justification: the columns are narrow
-#set text(hyphenate: false)
-#set par(justify: false)
-#table(
-  columns: (auto, 1fr, 2.2fr),
-  align: left,
-  table.header([*Note*], [*Meaning*], [*Explanation*]),
-  [Ṣaḍja], [Born of six], [Produced by six organs of speech: the nose, throat, chest, palate, tongue and teeth. It is also explained as the note that gives birth to the other six.],
-  [R̥ṣabh], [Bull; also eminent or best], [Said to rise with the force of a bull, or to resemble its bellow.],
-  [Gāndhār], [Of Gandhāra, or bearer of fragrance], [Explained as carrying the fragrance of melody or as pleasing the Gandharvas, the celestial musicians. Many historians instead trace it to the ancient region of Gandhāra.],
-  [Madhyam], [Middle], [The midpoint of the seven notes, with three below it and three above.],
-  [Pañcam], [Fifth], [The fifth note ascending from Sā.],
-  [Dhaivat], [Relating to wisdom], [Traditionally linked to the wise, who appreciate it. Its original derivation is uncertain.],
-  [Niṣād], [Sitting down], [The note in which the others come to rest, ending the cycle before the upper Sā. Some also link it to the ancient Niṣāda people.],
-)]
-]
-
 == Reading the Notation
 
 In the notation, a plain capital letter stands for a śuddha or acala note. A komal note is underlined, as in #komal[R], and the tīvra Ma carries a short vertical mark above it: #tivra[M]. A dot above a note places it in the upper octave#idx("Tār saptak") and a dot below in the lower#idx("Mandra saptak"). A single bar separates sections#idx("Aṅg") of a line, and a double bar marks its end.
-
-== How to Practise
-
-Begin by choosing a comfortable pitch for Sā. All the other notes are placed in relation to it, so it pays to sound a drone, such as a tānpūrā#idx("Tānpūrā"), and to keep returning to Sā until you can find it with confidence.
-
-Practise each exercise slowly at first. Aim for every note to be clear and in tune before you increase the speed. Sing the names of the notes as you go, and once a pattern is secure, try it on the open vowel _ā_, a practice called _ākār_#idx("Ākār"). A short practice every day will serve you better than a long one now and then.

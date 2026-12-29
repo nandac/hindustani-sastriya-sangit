@@ -255,3 +255,39 @@
     ))
   }
 }
+
+// Ornament marks
+// Kaṇ: a small grace note raised before the main note
+#let kan(grace, note) = [#super(typographic: false, size: 0.75em, grace)#note]
+
+// Mīṇḍ: an arc over the notes that are glided between
+#let meend(body) = context {
+  let size = measure(body)
+  box(inset: (top: 0.5em), {
+    body
+    place(top + left, dy: -0.15em, curve(
+      stroke: 0.6pt,
+      curve.move((0pt, 0pt)),
+      curve.quad((size.width / 2, -0.55em), (size.width, 0pt)),
+    ))
+  })
+}
+
+// A note with a wavy line under it for an oscillation. `height` sets how wide
+// the shake is drawn.
+#let oscillate(note, waves: 3, height: 0.3em) = context {
+  let w = 2em.to-absolute()
+  let step = w / (waves * 2)
+  box(width: w, {
+    align(center, note)
+    v(-0.5em)
+    curve(
+      stroke: 0.6pt,
+      curve.move((0pt, 0pt)),
+      ..range(waves * 2).map(i => curve.quad(
+        (step * (i + 0.5), if calc.even(i) { -height } else { height }),
+        (step * (i + 1), 0pt),
+      )),
+    )
+  })
+}

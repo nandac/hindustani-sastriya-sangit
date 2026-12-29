@@ -54,17 +54,21 @@
 #show: main-matter
 #show: chapter-pages
 
-#include "01-before-we-begin/01-before-we-begin.typ"
-#include "02-alankar/01-alankar.typ"
-#include "03-sloka/01-sloka.typ"
-#include "04-bhajan/01-bhajan.typ"
+#include "01-roots-and-traditions/01-roots-and-traditions.typ"
+#include "02-before-we-begin/01-before-we-begin.typ"
+#include "03-alankar/01-alankar.typ"
+#include "04-sloka/01-sloka.typ"
+#include "05-bhajan/01-bhajan.typ"
 
 // Appendix
 #show: appendix
 #show: chapter-pages
 
+#include "gamakas.typ"
 #include "pronunciation.typ"
 #include "glossary.typ"
+
+#bibliography("references.bib", full: true, title: [Bibliography], style: "ieee")
 
 #heading(numbering: none)[Index]
 #book-index()

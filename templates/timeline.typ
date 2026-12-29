@@ -3,7 +3,8 @@
 #import "colors.typ": primary, band, ink
 
 #let timeline(events) = {
-  set par(justify: false, first-line-indent: 0pt)
+  set par(justify: false, first-line-indent: 0pt, leading: 0.8em)
+  set text(size: 0.9em) // same size as parallel-timeline
   grid(
     columns: (9.5em, 1fr),
     ..for (i, event) in events.enumerate() {
@@ -22,7 +23,7 @@
           inset: (left: 1.3em, bottom: bottom),
           {
             place(dx: -1.3em - 3.5pt, dy: 0.1em, circle(radius: 3.5pt, fill: primary, stroke: 1pt + white))
-            block(below: 0.6em, text(weight: "semibold", fill: ink, event.title))
+            block(below: 0.9em, text(weight: "semibold", fill: ink, event.title))
             event.body
           },
         ),
@@ -44,7 +45,7 @@
 // Two timelines side by side, with the dates down the middle. Each row is
 // (time:, north:, south:), where north and south are (title:, body:) or omitted.
 #let parallel-timeline(rows, north: [], south: []) = {
-  set par(justify: false, first-line-indent: 0pt)
+  set par(justify: false, first-line-indent: 0pt, leading: 0.8em)
   set text(size: 0.9em)
   let line-stroke = 1.2pt + band.darken(15%)
   let dot(dx) = place(dx: dx - 3.5pt, dy: 0.1em, circle(radius: 3.5pt, fill: primary, stroke: 1pt + white))
@@ -55,7 +56,7 @@
     inset: if side == left { (right: 1.1em, bottom: 1.4em) } else { (left: 1.1em, bottom: 1.4em) },
     if event != none {
       if side == left { place(right, dot(1.1em + 3.5pt)) } else { dot(-1.1em) }
-      block(below: 0.6em, text(weight: "semibold", fill: ink, event.title))
+      block(below: 0.9em, text(weight: "semibold", fill: ink, event.title))
       event.body
     },
   )

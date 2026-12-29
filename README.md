@@ -35,8 +35,8 @@ The book is set up for reading on screen. For double-sided printing, set `open-r
 | --- | --- |
 | `hindustani-sastriya-sangit.typ` | Main file: book settings and chapter order |
 | `dedication.typ`, `preface.typ`, `transliteration-note.typ` | Front matter |
-| `01-before-we-begin/`, `02-alankar/`, `03-sloka/` | Chapters |
-| `pronunciation.typ`, `glossary.typ` | Appendix |
+| `01-roots-and-traditions/`, `02-before-we-begin/`, `03-alankar/`, `04-sloka/`, `05-bhajan/` | Chapters |
+| `gamakas.typ`, `pronunciation.typ`, `glossary.typ` | Appendices |
 | `templates/` | Cover, chapter pages, colours, table style, index and notation helpers |
 | `images/` | Images used in the book |
 
