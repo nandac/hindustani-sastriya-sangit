@@ -14,4 +14,9 @@ This book is therefore a written companion to lessons for those beginning to stu
 
 Above all, listen: to your teacher, to accomplished musicians and to your own voice. A page can show you the notes, but only your voice or instrument can turn them into music. I hope this book helps you on that journey.
 
-#align(right)[_Nandakumar Chandrasekhar_]
+#v(1.5em)
+#align(right, text(size: 10pt)[
+  #smallcaps[Nandakumar Chandrasekhar] \
+  #text(size: 9pt)[_Coimbatore, India_ \
+  _29 December 2026_]
+])
