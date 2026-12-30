@@ -54,7 +54,7 @@
 #show: main-matter
 #show: chapter-pages
 
-#include "01-roots-and-traditions/01-roots-and-traditions.typ"
+#include "01-foundations/01-foundations.typ"
 #include "02-alankar/01-alankar.typ"
 #include "03-sloka/01-sloka.typ"
 #include "04-bhajan/01-bhajan.typ"

@@ -1,9 +1,13 @@
 #import "../templates/index.typ": idx
 #import "../templates/timeline.typ": timeline, parallel-timeline
 
-== A Brief History of Indian Classical Music
+== A Brief History
 
-Indian classical music has a history spanning several millennia, from the chanting of the Vēdas to the modern concert stage. The timeline below traces its major milestones.
+In the Indian tradition, sound has long been held to be sacred. The hymns of the Vēdas were received with reverence, learnt by heart and passed from teacher to student, with devoted attention to the pitch of every syllable. It is with this chanting that the story of our music begins, and the same spirit lives on wherever a student sits before a _guru_, listens and sings in response.
+
+Over many centuries, sages and scholars reflected deeply on what they heard. They described the notes and the relationships between them, the scales and rhythms, and the power of melody to awaken feeling in the listener. Through their treatises, their learning has come down to us, and we remain greatly indebted to them.
+
+The story is told here in two parts. The first traces the path shared by all Indian music up to the thirteenth century. The second follows the Hindustani and Carnatic traditions side by side to the present day, each with its own saints, composers and masters. Scholars still discuss the dates of the earliest works, so those given here should be taken as approximate.
 
 === From the Vēdas to the _Saṅgīta Ratnākara_ (c. 1500 BCE - 13th century CE)
 
@@ -73,10 +77,9 @@ last great text to speak for the whole of India. After it, Indian classical musi
 gradually divided into two traditions: Hindustani in the North and Carnatic in the
 South. Both still honour it as their common foundation.
 
-=== Milestones in Hindustani and Carnatic Music after Their Divergence
+=== The Hindustani and Carnatic Traditions (Late 13th Century - Present)
 
-From the late 13th century onwards, each tradition followed its own path. The timeline below places them side by side, showing what was happening in
-the North and the South at about the same time.
+From the late 13th century onwards, each tradition followed its own path. The timeline below places them side by side, showing what was happening in the North and the South at about the same time.
 
 #let tracks = (
   (
