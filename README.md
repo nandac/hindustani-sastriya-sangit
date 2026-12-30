@@ -6,7 +6,7 @@ It is a written companion to lessons for beginning students of vocal or instrume
 
 ## Contents
 
-- **Foundations**: history, instruments, the twelve notes, the meanings of their names, how to read the notation, ornaments, gamakas and how to practise
+- **Foundations**: history, instruments, the twelve notes, the meanings of their names, how to read the notation, ornaments, gamakas, ṭhāṭ, rāg, tāl and how to practise
 - **Alaṅkār**: note pattern and combination pattern exercises
 - **Ślōka**: Guru Stuti, Sarasvatī Dhyāna Ślōka and Gaṇēśa Dhyāna Ślōka, set to svar
 - **Appendix**: pronunciation guide, glossary and index

@@ -1,8 +1,28 @@
 #import "../templates/index.typ": idx
+#import "../templates/tree.typ": tree
 #import "../templates/table-style.typ": header-fill
 #import "../templates/sangit.typ": komal, tivra, high
 
 == Positioning of Notes (Svar Sthān)
+
+A _svar_, or musical note, is a sound of definite pitch and regular vibration, held long enough to express something and to please the listener. There are seven: Ṣaḍj, R̥ṣabh, Gāndhār, Madhyam, Pañcam, Dhaivat and Niṣād, sung as Sā, Rē, Ga, Ma, Pa, Dha and Ni.
+
+Sā and Pa are _acala_, or fixed: they are at rest and have no other form. The remaining five are _śuddha_, or natural, in their unaltered positions, and become _vikr̥t_#idx("Vikr̥t"), or altered, when moved from them. Rē, Ga, Dha and Ni can be lowered to become _komal_, while Ma alone can be raised to become _tīvra_. This gives twelve notes in all.
+
+#figure(
+  kind: image,
+  supplement: [Figure],
+  caption: [The classification of the notes.],
+  alt: "A tree: Svar divides into Śuddha (Rē, Ga, Ma, Dha, Ni), Acala (Sā, Pa) and Vikr̥t. Vikr̥t divides into Komal (Rē, Ga, Dha, Ni) and Tīvra (Ma).",
+  block(breakable: false, width: 100%, tree((
+    [Svar], [musical note], rgb("#f6c1c7"),
+    ([Śuddha], [Rē Ga Ma Dha Ni], rgb("#c6e6bd")),
+    ([Acala], [Sā Pa], rgb("#c5d3f5")),
+    ([Vikr̥t], [altered], rgb("#dcc9ec"),
+      ([Komal], [Rē Ga Dha Ni], rgb("#ffd9a8")),
+      ([Tīvra], [Ma], rgb("#f9c2da"))),
+  ))),
+)
 
 Hindustani music uses a movable tonic system therefore the starting note Sā#idx("Sā (Ṣaḍj)") is based on the pitch of the singer and the remaining 11 semitones (_svar_)#idx("Svar")#idx("Svar Sthān") are positioned relative to this starting note in sequence across an octave (_saptak_)#idx("Saptak").
 
@@ -100,5 +120,7 @@ Hindustani music uses a movable tonic system therefore the starting note Sā#idx
 ]]
 
 == Reading the Notation
+
+Music moves mainly through three _saptaks_, or octaves: the _mandra_ (low), the _madhya_ (middle) and the _tār_ (high).
 
 In the notation, a plain capital letter stands for a śuddha or acala note. A komal note is underlined, as in #komal[R], and the tīvra Ma carries a short vertical mark above it: #tivra[M]. A dot above a note places it in the upper octave#idx("Tār saptak") and a dot below in the lower#idx("Mandra saptak"). A single bar separates sections#idx("Aṅg") of a line, and a double bar marks its end.
