@@ -6,7 +6,7 @@ It is a written companion to lessons for beginning students of vocal or instrume
 
 ## Contents
 
-- **Before We Begin**: the twelve notes, the meanings of their names, how to read the notation and how to practise
+- **Roots and Traditions**: history, instruments, the twelve notes, the meanings of their names, how to read the notation, ornaments, gamakas and how to practise
 - **Alaṅkār**: note pattern and combination pattern exercises
 - **Ślōka**: Guru Stuti, Sarasvatī Dhyāna Ślōka and Gaṇēśa Dhyāna Ślōka, set to svar
 - **Appendix**: pronunciation guide, glossary and index
@@ -35,8 +35,8 @@ The book is set up for reading on screen. For double-sided printing, set `open-r
 | --- | --- |
 | `hindustani-sastriya-sangit.typ` | Main file: book settings and chapter order |
 | `dedication.typ`, `preface.typ`, `transliteration-note.typ` | Front matter |
-| `01-roots-and-traditions/`, `02-before-we-begin/`, `03-alankar/`, `04-sloka/`, `05-bhajan/` | Chapters |
-| `gamakas.typ`, `pronunciation.typ`, `glossary.typ` | Appendices |
+| `01-roots-and-traditions/`, `02-alankar/`, `03-sloka/`, `04-bhajan/` | Chapters |
+| `pronunciation.typ`, `glossary.typ` | Appendices |
 | `templates/` | Cover, chapter pages, colours, table style, index and notation helpers |
 | `images/` | Images used in the book |
 

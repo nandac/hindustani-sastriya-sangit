@@ -8,43 +8,46 @@ Hindustani music uses a movable tonic system therefore the starting note Sā#idx
 
 // Single source of truth for both the table and the diagram below.
 #let styles = (
-  acala:  (fill: rgb("#e8eaf6"), stroke: rgb("#3f51b5"), label: "Acala (Fixed)"),
-  suddha: (fill: rgb("#e8f5e9"), stroke: rgb("#388e3c"), label: "Śuddha (Natural)"),
-  komal:  (fill: rgb("#fff3e0"), stroke: rgb("#f57c00"), label: "Komal (Flat)"),
-  tivra:  (fill: rgb("#fce4ec"), stroke: rgb("#c2185b"), label: "Tīvra (Sharp)"),
+  acala:  (fill: rgb("#e8eaf6"), stroke: rgb("#3f51b5"), label: "Acala (Fixed)", deva: "अचल"),
+  suddha: (fill: rgb("#e8f5e9"), stroke: rgb("#388e3c"), label: "Śuddha (Natural)", deva: "शुद्ध"),
+  komal:  (fill: rgb("#fff3e0"), stroke: rgb("#f57c00"), label: "Komal (Flat)", deva: "कोमल"),
+  tivra:  (fill: rgb("#fce4ec"), stroke: rgb("#c2185b"), label: "Tīvra (Sharp)", deva: "तीव्र"),
 )
 
 #let notes = (
-  (pos: 1,  name: [Ṣaḍj],   short: [Sā],  sym: [S], type: "acala"),
-  (pos: 2,  name: [R̥ṣabh],   short: [Rē],  sym: komal("R"), type: "komal"),
-  (pos: 3,  name: [R̥ṣabh],   short: [Rē],  sym: [R], type: "suddha"),
-  (pos: 4,  name: [Gāndhār], short: [Ga],  sym: komal("G"), type: "komal"),
-  (pos: 5,  name: [Gāndhār], short: [Ga],  sym: [G], type: "suddha"),
-  (pos: 6,  name: [Madhyam], short: [Ma],  sym: [M], type: "suddha"),
-  (pos: 7,  name: [Madhyam], short: [Ma],  sym: tivra("M"), type: "tivra"),
-  (pos: 8,  name: [Pañcam],  short: [Pa],  sym: [P], type: "acala"),
-  (pos: 9,  name: [Dhaivat], short: [Dha], sym: komal("D"), type: "komal"),
-  (pos: 10, name: [Dhaivat], short: [Dha], sym: [D], type: "suddha"),
-  (pos: 11, name: [Niṣād],   short: [Ni],  sym: komal("N"), type: "komal"),
-  (pos: 12, name: [Niṣād],   short: [Ni],  sym: [N], type: "suddha"),
+  (pos: 1,  name: [Ṣaḍj],   deva: [षड्ज], short: [Sā], deva-short: [सा],  sym: [S], type: "acala"),
+  (pos: 2,  name: [R̥ṣabh],   deva: [ऋषभ], short: [Rē], deva-short: [रे],  sym: komal("R"), type: "komal"),
+  (pos: 3,  name: [R̥ṣabh],   deva: [ऋषभ], short: [Rē], deva-short: [रे],  sym: [R], type: "suddha"),
+  (pos: 4,  name: [Gāndhār], deva: [गान्धार], short: [Ga], deva-short: [ग],  sym: komal("G"), type: "komal"),
+  (pos: 5,  name: [Gāndhār], deva: [गान्धार], short: [Ga], deva-short: [ग],  sym: [G], type: "suddha"),
+  (pos: 6,  name: [Madhyam], deva: [मध्यम], short: [Ma], deva-short: [म],  sym: [M], type: "suddha"),
+  (pos: 7,  name: [Madhyam], deva: [मध्यम], short: [Ma], deva-short: [म],  sym: tivra("M"), type: "tivra"),
+  (pos: 8,  name: [Pañcam],  deva: [पंचम], short: [Pa], deva-short: [प],  sym: [P], type: "acala"),
+  (pos: 9,  name: [Dhaivat], deva: [धैवत], short: [Dha], deva-short: [ध], sym: komal("D"), type: "komal"),
+  (pos: 10, name: [Dhaivat], deva: [धैवत], short: [Dha], deva-short: [ध], sym: [D], type: "suddha"),
+  (pos: 11, name: [Niṣād],   deva: [निषाद], short: [Ni], deva-short: [नि],  sym: komal("N"), type: "komal"),
+  (pos: 12, name: [Niṣād],   deva: [निषाद], short: [Ni], deva-short: [नि],  sym: [N], type: "suddha"),
 )
 
 #idx("Acala")#idx("Śuddha")#idx("Komal")#idx("Tīvra")#idx("R̥ṣabh (Rē)")#idx("Gāndhār (Ga)")#idx("Madhyam (Ma)")#idx("Pañcam (Pa)")#idx("Dhaivat (Dha)")#idx("Niṣād (Ni)")
 #figure(
   caption: [The twelve notes (svar) of the octave, with their positions, types and notation symbols.],
 )[#table(
-  columns: (auto, 1fr, auto, 1fr, auto),
-  align: (center, left, center, left, center),
+  columns: 6,
+  inset: (x: 10pt, y: 5pt),
+  align: (center, left, center, left, left, center),
   fill: (_, y) => if y == 0 { header-fill } else { styles.at(notes.at(y - 1).type).fill },
   table.header(
     [*Position*],
-    [*Romanized Name*],
+    [*Name*],
     [*Short Form*],
-    [*Type of Note*],
-    [*Notation Symbol*],
+    [*Type*],
+    [*Meaning*],
+    [*Notation*],
   ),
   ..notes.map(n => (
-    [#n.pos], n.name, n.short, [#styles.at(n.type).label], n.sym,
+    [#n.pos], [#n.name #h(0.4em) #text(lang: "hi", n.deva)], [#n.short #h(0.4em) #text(lang: "hi", n.deva-short)], [#styles.at(n.type).label.split(" (").first() #h(0.4em) #text(lang: "hi", styles.at(n.type).deva)],
+    styles.at(n.type).label.split(" (").last().trim(")", at: end), n.sym,
   )).flatten(),
 )]
 
