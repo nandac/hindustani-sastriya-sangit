@@ -29,7 +29,7 @@
     ([Bāṁsurī], [Śahnāī], [Harmonium], [Śaṅkh]), rgb("#2f3e8f"), [blows air]),
 )
 
-== Classification of Instruments
+== Instruments (Vādya)
 
 Indian music groups its instruments, or _vādya_#idx("Vādya"), by the way they produce sound. The _Nāṭyaśāstra_ describes four classes: stringed instruments, drums, solid instruments and wind instruments @bharata_ghosh[ch. 28]. Today bowed instruments are often counted separately, giving the five families shown below.
 
@@ -45,9 +45,10 @@ Indian music groups its instruments, or _vādya_#idx("Vādya"), by the way they 
   inset: (x: 6pt, y: 7pt),
   fill: (_, y) => if y == 0 { header-fill } else { families.at(y - 1).at(5).lighten(92%) },
   table.header([*Family*], [*Description*], [*Instruments*]),
-  ..families.zip(pictures).map((((name, deva, kind, how, examples, color, _), (folder, files))) => (
+  ..families.zip(pictures).map((((name, deva, kind, how, examples, color, verb), (folder, files))) => (
     [#text(fill: color, weight: "bold", size: 1.1em)[#name Vādya] \
-      #text(lang: "hi", deva) वाद्य],
+      #text(lang: "hi", deva) वाद्य \
+      #text(size: 0.85em, fill: color)[_#(verb)_]],
     [#text(fill: color, weight: "bold", kind) \
       #text(size: 0.9em, how)],
     grid(
@@ -60,12 +61,3 @@ Indian music groups its instruments, or _vādya_#idx("Vādya"), by the way they 
     ),
   )).flatten(),
 )]
-
-As an aid to memory, each family can be summed up by its action:
-
-#table(
-  columns: (1fr,) * families.len(),
-  align: center,
-  table.header(..families.map(f => text(fill: f.at(5), f.at(0)))),
-  ..families.map(f => f.at(6)),
-)

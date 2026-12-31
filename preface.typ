@@ -2,9 +2,9 @@
 
 Music entered my life in childhood through Swami Shantanand Saraswati, a direct disciple of Swami Sivananda of Rishikesh. Swamiji, as we lovingly called him, taught us _Saṅkīrtan Yōga_, the spiritual practice of singing God's name together, and in doing so planted a seed of music in me. I dedicate this book to him.
 
-My parents, Dr R. Chandrasekhar and Mrs Jayanthi Chandrasekhar, nurtured that seed and encouraged my love of music at every step. So did the teachers who have guided me over the years: Srimati Raji Sekar of the Temple of Fine Arts, Singapore, and Sri Vijayendra Rao and Srimati Girija Ma of the Temple of Fine Arts, Coimbatore. I am deeply grateful to them all.
+My parents, Dr R. Chandrasekhar and Mrs Jayanthi Chandrasekhar, nurtured that seed and encouraged my love of music at every step. So did the teachers who have guided me over the years: Śrīmatī Raji Sekar of the Temple of Fine Arts, Singapore, and Śrī Vijayendra Rao and Śrīmatī Girija Ma of the Temple of Fine Arts, Coimbatore. I am deeply grateful to them all.
 
-I owe a special debt to Sri Kedar Karat of the Temple of Fine Arts, Coimbatore, my Hindustani music teacher and co-author. Much of the theory, terminology and many of the songs in this book come directly from his teaching, and it would not have been possible without his guidance.
+I owe a special debt to Śrī Kedar Karat of the Temple of Fine Arts, Coimbatore, my Hindustani music teacher and co-author. Much of the theory, terminology and many of the songs in this book come directly from his teaching, and it would not have been possible without his guidance.
 
 I should say at the outset that I am not a professional musician, nor do I hold any formal qualification in music. This book is simply a labour of love.
 

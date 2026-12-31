@@ -12,7 +12,7 @@
 
 #show: bookly.with(
   title: "Hindustānī Śāstrīya Saṅgīt",
-  author: "Sri Kedar Karat & Nandakumar Chandrasekhar",
+  author: "Śrī Kedar Karat & Nandakumar Chandrasekhar",
   theme: classic,
   colors: (primary: primary),
   tufte: false,
@@ -30,11 +30,22 @@
 #set page(margin: 20mm)
 
 // All headings semibold
-#show heading: set text(weight: "semibold")
+#show heading: set text(weight: "semibold", hyphenate: false)
+// Headings are never justified, which would stretch the gaps between words
+#show heading: set par(justify: false)
+
+// Captions a little smaller than the text, with a bold "Figure 1.1" or "Table 1.1"
+#show figure.caption: set text(size: 9.5pt)
+#show figure.caption: it => context {
+  strong[#it.supplement #it.counter.display(it.numbering)]
+  [: ]
+  it.body
+}
 
 // Internal links, external links and cross-references in blue
 #show link: set text(fill: blue)
 #show ref: set text(fill: blue)
+#show footnote: set text(fill: blue)
 
 // Shared look for every table (cream header, brown text)
 #show: table-style
@@ -49,6 +60,8 @@
 // No dot leaders between entries and page numbers
 #set outline.entry(fill: none)
 #tableofcontents
+#listoffigures
+#listoftables
 
 // Main matter: each level-1 heading is a chapter
 #show: main-matter
@@ -64,6 +77,8 @@
 #show: chapter-pages
 
 #include "pronunciation.typ"
+#include "gamakas.typ"
+#include "carnatic-notes.typ"
 #include "glossary.typ"
 
 #bibliography("references.bib", full: true, title: [Bibliography], style: "ieee")

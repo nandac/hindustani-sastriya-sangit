@@ -13,6 +13,10 @@
   show heading.where(level: 1): it => {
     if it.numbering == none { return it }
 
+    // Figure and table numbers start again in every chapter and appendix
+    counter(figure.where(kind: image)).update(0)
+    counter(figure.where(kind: table)).update(0)
+
     context {
       // Any blank page this inserts carries no running header or footer.
       if states.open-right.get() {
@@ -42,7 +46,10 @@
                 height: 70pt,
                 stroke: none,
               ),
-              text(size: 36pt, weight: "semibold")[#it.body],
+              {
+                set par(justify: false)
+                text(size: 36pt, weight: "semibold", hyphenate: false)[#it.body]
+              },
             )
           ]
         ]

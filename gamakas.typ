@@ -1,5 +1,5 @@
-#import "../templates/index.typ": idx
-#import "../templates/table-style.typ": header-fill
+#import "templates/index.typ": idx
+#import "templates/table-style.typ": header-fill
 
 #let maroon = rgb("#7b1e2b")
 #let teal = rgb("#12636b")
@@ -10,12 +10,12 @@
 #show figure: set block(breakable: true)
 #show table.cell: set block(breakable: false)
 
-== The Fifteen Gamakas <gamakas>
+= The Fifteen Graces (Gamak) <gamakas>
 
-Śārṅgadēva's _Saṅgīta Ratnākara_ describes fifteen _gamakas_#idx("Gamaka"), or ways of moving a note @sharngadeva_shringy[ch. 3]. The third column gives the closest modern equivalent. These matches are approximate, since the old descriptions cannot be checked against the sound of the time.
+_Gamak_#idx("Gamak") has no exact English equivalent, so this book calls them “graces”: the small touches, such as an oscillation, a slide or a gentle bend, that add beauty and expression to a note. Śārṅgadēva's _Saṅgīta Ratnākara_ describes fifteen _gamakas_, or ways of gracing a note, @sharngadeva_shringy[ch. 3]. The word therefore had a wider meaning then than it often has today, when Gamak usually names just one ornament, the heavy oscillation. The table below sets each of the fifteen beside its closest modern equivalent, though these matches can only be approximate, since we cannot hear how the old descriptions sounded.
 
 #figure(
-  caption: [The fifteen gamakas and their closest modern equivalents.],
+  caption: [The fifteen gamakas of the _Saṅgīta Ratnākara_ and their closest modern equivalents.],
 )[
 #set par(justify: false)
 #table(
@@ -25,9 +25,9 @@
   fill: (_, y) => if y == 0 { header-fill } else if calc.even(y) { rgb("#fdf3e3") } else { rgb("#fffaf3") },
   table.header([*Gamaka*], [*Meaning*], [*Modern Equivalent*], [*Symbol*]),
   ..(
-    ([Tiripa], [तिरिप], [A quick shake], [Fast gamak], "tiripa"),
+    ([Tiripa], [तिरिप], [A quick oscillation], [Fast gamak], "tiripa"),
     ([Sphurita], [स्फुरित], [A small, jerked touch], [Kaṇ-svar], "sphurita"),
-    ([Kampita], [कम्पित], [A shaken note], [Gamak], "kampita"),
+    ([Kampita], [कम्पित], [An oscillating note], [Gamak], "kampita"),
     ([Līna], [लीन], [A note that melts into the next], [Slow mīṇḍ], "lina"),
     ([Āndōlita], [आन्दोलित], [A slow swing, like a cradle], [Āndōlan], "andolita"),
     ([Vali], [वलि], [A curving, zigzag movement], [Vakra movement], "vali"),
@@ -41,6 +41,6 @@
     ([Nāmita], [नामित], [A note gently bent downwards], [Mīṇḍ through śrutis], "namita"),
     ([Miśrita], [मिश्रित], [A mixture of gamakas], [Zamzamā], "misrita"),
   ).map(((name, deva, meaning, today, art)) => (
-    [#text(fill: maroon, weight: "bold", name) #h(0.4em) #text(lang: "hi", deva)], meaning, today, image("../images/gamaka/" + art + ".png", width: 3.6em, height: 1.5em, fit: "contain"),
+    [#text(fill: maroon, weight: "bold", name) #h(0.4em) #text(lang: "hi", deva)], meaning, today, image("images/gamaka/" + art + ".png", width: 3.6em, height: 1.5em, fit: "contain"),
   )).flatten(),
 )]

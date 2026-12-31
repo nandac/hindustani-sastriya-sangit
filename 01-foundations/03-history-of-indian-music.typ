@@ -3,7 +3,7 @@
 
 == A Brief History
 
-In the Indian tradition, sound has long been held to be sacred. The hymns of the Vēdas were received with reverence, learnt by heart and passed from teacher to student, with devoted attention to the pitch of every syllable. It is with this chanting that the story of our music begins, and the same spirit lives on wherever a student sits before a _guru_, listens and sings in response.
+In Sanātana Dharma#idx("Sanātana Dharma"), sound has long been held to be sacred. The hymns of the Vēdas were received with reverence, learnt by heart and passed from teacher to student, with devoted attention to the pitch of every syllable. It is with this chanting that the story of our music begins, and the same spirit lives on wherever a student sits before a _guru_, listens and sings in response.
 
 Over many centuries, sages and scholars reflected deeply on what they heard. They described the notes and the relationships between them, the scales and rhythms, and the power of melody to awaken feeling in the listener. Through their treatises, their learning has come down to us, and we remain greatly indebted to them.
 
@@ -23,7 +23,7 @@ The story is told here in two parts. The first traces the path shared by all Ind
     time: [c. 800 - 400 BCE],
     title: [The Upaniṣadic Period: Philosophy of Sound],
     body: [
-      The Upaniṣads#idx("Upaniṣad"), such as the _Chāndōgya_, _Br̥hadāraṇyaka_ and _Taittirīya_, explored the deeper nature of sound. They linked sound (_Śabda_) to ether (_Ākāśa_) and life force (_Prāṇa_), and regarded song (_Sāman_) as the highest form of human expression. They also gave a special place to the sacred syllable _ŌṀ_, describing it as the source of all speech @olivelle1998[esp. _Taittirīya Upaniṣad_ 2.1.1, _Chāndogya Upaniṣad_ 1.1.1-1.1.3 and 2.23.3, and _Bṛhadāraṇyaka Upaniṣad_ 1.3.22-23] @beck1993.
+      The Upaniṣads#idx("Upaniṣad"), such as the _Chāndōgya_, _Br̥hadāraṇyaka_ and _Taittirīya_, explored the deeper nature of sound. They linked sound (_Śabda_) to ether (_Ākāśa_) and life force (_Prāṇa_), and regarded song (_Sāman_) as the highest form of human expression. They also gave a special place to the sacred syllable _ŌṀ_, describing it as the source of all speech @olivelle1998[esp. _Taittirīya Upaniṣad_ 2.1.1, _Chāndōgya Upaniṣad_ 1.1.1-1.1.3 and 2.23.3, and _Br̥hadāraṇyaka Upaniṣad_ 1.3.22-23] @beck1993.
     ],
   ),
   (
@@ -177,7 +177,7 @@ From the late 13th century onwards, each tradition followed its own path. The ti
     north: (
       title: [Bhatkhande and Paluskar],
       body: [
-        Two reformers brought Hindustani music from the royal courts to the public. Pandit V. N. Bhatkhande arranged the rāgs into ten Ṭhāṭs#idx("Ṭhāṭ") and published notated compositions in the _Kramik Pustak Mālikā_. Pandit V. D. Paluskar founded the Gāndharva Mahāvidyālaya music schools and introduced public ticketed concerts @bakhle2005.
+        Two reformers brought Hindustani music from the royal courts to the public. Paṇḍit V. N. Bhatkhande arranged the rāgs into ten Ṭhāṭs#idx("Ṭhāṭ") and published notated compositions in the _Kramik Pustak Mālikā_. Paṇḍit V. D. Paluskar founded the Gāndharva Mahāvidyālaya music schools and introduced public ticketed concerts @bakhle2005.
       ],
     ),
     south: (

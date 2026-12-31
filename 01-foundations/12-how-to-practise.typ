@@ -1,6 +1,6 @@
 #import "../templates/index.typ": idx
 
-== How to Practise
+== How to Practise (Riyāz)
 
 The student should begin by choosing a comfortable pitch for Sā. All the other notes are placed in relation to it, and it is this relationship that gives each note its meaning, so it helps to sound a drone, such as a tānpūrā#idx("Tānpūrā"), and to keep returning to Sā until it can be found with confidence.
 

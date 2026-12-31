@@ -4,23 +4,27 @@
 
 == Rhythm (Tāl)
 
-People have long found rhythm around them: in the beating of the heart, in day and night, in the tides and the seasons. These repeating patterns find their musical form in _tāl_#idx("Tāl"). Just as rāg gives order to melody, tāl gives order to time: it is a cycle of a fixed number of beats, repeated over and over.
+Rhythm is all around us: in the beat of the heart, the turn of day and night, the ebb and flow of the tides and the round of the seasons. In music, such recurring patterns take shape as _tāl_#idx("Tāl"), a cycle with a fixed number of beats that repeats again and again @wade_music[ch. 5]. What rāg does for melody, tāl does for time: it gives it order.
 
-#table(
+Table @tab-tal-terms gives the terms used to describe how a tāl is built, counted and played.
+
+#figure(
+  caption: [The basic terms of tāl.],
+)[#table(
   columns: 2,
   align: left + horizon,
   inset: (x: 10pt, y: 5pt),
   table.header([*Term*], [*Meaning*]),
-  [Mātrā#idx("Mātrā")], [One beat.],
-  [Sam#idx("Sam")], [The first beat of the cycle.],
-  [Vibhāg#idx("Vibhāg") or aṅg#idx("Aṅg")], [A section of the cycle. Tīntāl, for example, has sixteen mātrās in four vibhāgs of four.],
-  [Bōl#idx("Bōl")], [The spoken syllables that stand for the strokes of the tablā.],
-  [Lay#idx("Lay")], [Tempo. The longer the gap between beats, the slower the lay.],
-  [Tālī#idx("Tālī")], [A clap, marking an important beat.],
-  [Khālī#idx("Khālī")], [A wave of the hand, marking an unstressed section, often half way through the cycle.],
-)
+  [Mātrā#idx("Mātrā") #h(0.3em) #text(lang: "hi")[मात्रा]], [A single beat, the unit in which a tāl is counted.],
+  [Vibhāg#idx("Vibhāg") #h(0.3em) #text(lang: "hi")[विभाग] or aṅg#idx("Aṅg") #h(0.3em) #text(lang: "hi")[अंग]], [A section of the cycle. Tīntāl, for example, has sixteen mātrās in four vibhāgs of four.],
+  [Sam#idx("Sam") #h(0.3em) #text(lang: "hi")[सम]], [The first and most strongly felt beat of the cycle.],
+  [Tālī#idx("Tālī") #h(0.3em) #text(lang: "hi")[ताली]], [A clap that marks the start of a stressed vibhāg.],
+  [Khālī#idx("Khālī") #h(0.3em) #text(lang: "hi")[खाली]], [A wave of the hand that marks the start of an unstressed vibhāg, often half way through the cycle.],
+  [Bōl#idx("Bōl") #h(0.3em) #text(lang: "hi")[बोल]], [A spoken syllable that stands for a stroke on the tablā.],
+  [Laya#idx("Laya") #h(0.3em) #text(lang: "hi")[लय]], [The tempo. The longer the gap between beats, the slower the laya.],
+)] <tab-tal-terms>
 
-=== Common Tāls
+=== Common Rhythm Cycles
 
 In the patterns below, + marks the sam, ◡ marks the khālī and – marks a further tālī.
 
