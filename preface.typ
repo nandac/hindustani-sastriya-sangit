@@ -1,6 +1,6 @@
 = Preface
 
-Music entered my life in childhood through Swami Shantanand Saraswati, a direct disciple of Swami Sivananda of Rishikesh. Swamiji, as we lovingly called him, taught us _Saṅkīrtan Yōga_, the spiritual practice of singing God's name together, and in doing so planted a seed of music in me. I dedicate this book to him.
+Music entered my life in childhood through His Holiness Swami Shantanand Saraswati, a direct disciple of Swami Sivananda of Rishikesh. Swamiji, as we lovingly called him, taught us _Saṅkīrtan Yōga_, the spiritual practice of singing and chanting the Divine's name together, and in doing so planted the seed of music in me. I dedicate this book to him.
 
 My parents, Dr R. Chandrasekhar and Mrs Jayanthi Chandrasekhar, nurtured that seed and encouraged my love of music at every step. So did the teachers who have guided me over the years: Śrīmatī Raji Sekar of the Temple of Fine Arts, Singapore, and Śrī Vijayendra Rao and Śrīmatī Girija Ma of the Temple of Fine Arts, Coimbatore. I am deeply grateful to them all.
 

@@ -129,7 +129,7 @@
   }
   let pad(before, body) = grid.cell(inset: (left: before + 1pt, right: 1pt, y: 3pt), body)
   block(breakable: false, above: 1.4em, below: 1.4em, {
-    set text(font: "Noto Sans", top-edge: "ascender", bottom-edge: "descender")
+    set text(font: "Noto Sans Mono", top-edge: "ascender", bottom-edge: "descender")
     grid(
       columns: cells.len(),
       align: left,
@@ -228,7 +228,7 @@
     ..args,
   )
 
-  set text(font: "Noto Sans", size: 11pt)
+  set text(font: "Noto Sans Mono", size: 11pt)
   set par(leading: 0.35em, justify: false)
 
   if head-rows.len() > 0 {

@@ -44,7 +44,7 @@ _O Lord (Gaṇēśa), with curved trunk, large body, and the radiance of ten mil
  ("mahā", "large, great"),
  ("kāya", "body"),
  ("sūrya", "sun"),
- ("kōṭi", [crore, ten million, $10^7$ = 10 000 000]),
+ ("kōṭi", [crore, ten million, $10^7 = 10 000 000$]),
  ("sama", "equal"),
  ("prabhaḥ", "rays"),
  ("nirvighnaṁ", "free from obstacles"),

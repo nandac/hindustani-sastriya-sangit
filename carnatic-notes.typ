@@ -40,4 +40,4 @@ Hindustani and Carnatic music both divide the octave into twelve positions, but 
   )).flatten(),
 )] <tab-note-names>
 
-These positions give Carnatic music its 72 parent rāgas, the _mēḷakartās_#idx("Mēḷakartā"). Each takes one form of each of the seven notes. Sā and Pa are fixed. R̥ṣabh and Gāndhār have three forms each and, since Gāndhār must be the higher of the two, can be paired in six ways. Dhaivat and Niṣād likewise make six pairs, and Madhyam has two forms. This gives 6 × 2 × 6 = 72 mēḷakartās @viswanathan_allen.
+These positions give Carnatic music its 72 parent rāgas, the _mēḷakartās_#idx("Mēḷakartā"). Each takes one form of each of the seven notes. Sā and Pa are fixed. R̥ṣabh and Gāndhār have three forms each and, since Gāndhār must be the higher of the two, can be paired in six ways. Dhaivat and Niṣād likewise make six pairs, and Madhyam has two forms. This gives $6 times 2 times 6 = 72$ mēḷakartās @viswanathan_allen.

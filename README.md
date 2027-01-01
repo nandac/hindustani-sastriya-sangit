@@ -18,7 +18,11 @@ You will need:
 
 - [Typst](https://github.com/typst/typst#installation) (tested with 0.15.1)
 - The `make` command. On macOS, install it with `xcode-select --install`; on Debian or Ubuntu, with `sudo apt install make`
-- The Noto Serif, Noto Sans and Noto Sans Mono fonts from [Google Fonts](https://fonts.google.com/noto)
+- These fonts:
+  - Noto Serif (body text) and Noto Sans Mono (svar and sung words), from [Google Fonts](https://fonts.google.com/noto)
+  - Noto Serif Devanagari (Devanāgarī text), from Google Fonts
+  - STIX Two Math (mathematics), from [STIX Fonts](https://www.stixfonts.org)
+  - Symbola (a few symbols)
 - An internet connection for the first build, when Typst downloads the [bookly](https://typst.app/universe/package/bookly) package
 
 Then run:
@@ -45,7 +49,7 @@ The book is set up for reading on screen. For double-sided printing, set `open-r
 
 The helpers are in `templates/sangit.typ`.
 
-A capital letter is a śuddha or acala note and a small letter is a komal note, except for *Ma*, where `m` is śuddha and `M` is tīvra. `#high[S]` puts a dot above a note (tār saptak) and `#low[N]` puts one below (mandra saptak).
+Notes are always written as capitals. A plain capital is a śuddha or acala note, a line below marks komal (`Ṟ G̱ Ḏ Ṉ`), and `M̍` (or `M'`) is tīvra Ma. Small letters stop the build. `#high[S]` puts a dot above a note (tār saptak) and `#low[N]` puts one below (mandra saptak).
 
 ### Alaṅkār
 
@@ -59,8 +63,6 @@ Write one row per line, separating notes and bars with spaces. Every row must ha
   #high[S] N D P | M G R S ||
 ")
 ```
-
-Notes are always written as capitals. A plain capital is śuddha, a line below marks komal (`Ṟ G̱ Ḏ Ṉ`), and `M̍` (or `M'`) is tīvra Ma. Small letters stop the build.
 
 ### Rāg headings
 

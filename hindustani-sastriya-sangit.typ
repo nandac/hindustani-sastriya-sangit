@@ -37,6 +37,9 @@
 // The theme sets its own spacing, so the heading is wrapped in an outer block
 #show heading.where(level: 3): it => block(above: 1.6em, below: 1.25em, sticky: true, it)
 
+// All mathematics in STIX Two Math
+#show math.equation: set text(font: "STIX Two Math", size: 1.1em)
+
 // Captions a little smaller than the text, with a bold "Figure 1.1" or "Table 1.1"
 #show figure.caption: set text(size: 9.5pt)
 #show figure.caption: it => context {
