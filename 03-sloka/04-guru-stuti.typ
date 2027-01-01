@@ -2,6 +2,8 @@
 
 == Guru Stuti
 
+// The verse and its notation stay on one page
+#block(breakable: false)[
 === Ślōka
 
 gurur-brahmā gurur-viṣṇur-gurur-dēvō mahēśvaraḥ \
@@ -30,6 +32,7 @@ guruḥ-sākṣāt paraṁ brahma tasmai śrī guravē namaḥ
   "R/gu G/ra R/vē",
   "S+S+S/namaḥ",
 )
+]
 
 === Meaning
 

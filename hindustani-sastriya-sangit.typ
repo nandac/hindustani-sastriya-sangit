@@ -33,6 +33,9 @@
 #show heading: set text(weight: "semibold", hyphenate: false)
 // Headings are never justified, which would stretch the gaps between words
 #show heading: set par(justify: false)
+// More room above level-three headings, much as LaTeX gives a subsubsection.
+// The theme sets its own spacing, so the heading is wrapped in an outer block
+#show heading.where(level: 3): it => block(above: 1.6em, below: 1.25em, sticky: true, it)
 
 // Captions a little smaller than the text, with a bold "Figure 1.1" or "Table 1.1"
 #show figure.caption: set text(size: 9.5pt)
@@ -53,6 +56,7 @@
 // Front matter (roman page numbers): dedication, preface, note on transliteration, then contents
 #show: front-matter
 
+#include "copyright.typ"
 #include "dedication.typ"
 #include "preface.typ"
 #include "transliteration-note.typ"
@@ -76,6 +80,7 @@
 #show: appendix
 #show: chapter-pages
 
+#include "notation.typ"
 #include "pronunciation.typ"
 #include "gamakas.typ"
 #include "carnatic-notes.typ"

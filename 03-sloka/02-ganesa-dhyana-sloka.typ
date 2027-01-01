@@ -2,6 +2,8 @@
 
 == Gaṇēśa Dhyāna Ślōka
 
+// The verse and its notation stay on one page
+#block(breakable: false)[
 ===  Ślōka
 
 vakra tuṇḍa mahā kāya sūrya kōṭi sama prabhaḥ \
@@ -28,6 +30,7 @@ nirvighnaṁ kuru mē dēva sarva kāryēṣu sarvadā
   "P+P/kā R+R/ryēṣu",
   "G/sa R+G+R/rvad S+S/ā",
 )
+]
 
 === Meaning
 

@@ -3,7 +3,9 @@
 
 == Sound (Nād)
 
-All music begins with sound, or _nād_#idx("Nād"), which the yogic and musical texts of Sanātana Dharma#idx("Sanātana Dharma") divide into two kinds @sharngadeva_shringy[ch. 1, sec. 2] @beck1993[ch. 3]. _Anāhat nād_#idx("Anāhat nād"), or “unstruck” sound, arises without physical contact and lies beyond the reach of ordinary hearing. Traditionally identified with the primordial sound _ŌṀ_, it is said to be perceived only through deep yogic practice. Though sometimes loosely described as the “music of nature,” this is a misconception—the sounds of wind, water, and birds are still physical, struck sounds.
+All music begins with sound, or _nād_#idx("Nād"), which the yogic and musical texts of Sanātana Dharma#idx("Sanātana Dharma") divide into two kinds, _anāhat nād_ and _āhat nād_ @sharngadeva_adyar[ch. 1, sec. 2].
+
+_Anāhat nād_#idx("Anāhat nād"), or “unstruck” sound, arises without physical contact and lies beyond the reach of ordinary hearing. Traditionally identified with the primordial sound _ŌṀ_, it is said to be perceived only through deep yogic practice. Though sometimes loosely described as the “music of nature,” this is a misconception—the sounds of wind, water, and birds are still physical, struck sounds.
 
 _Āhat nād_#idx("Āhat nād"), or “struck” sound, arises from physical impact or friction and is audible to the human ear. This audible sound is further subdivided into two varieties: harsh noise (_karkaś_) and sound that is pleasing to the ear (_madhur_). Musical sound belongs to the second kind. Its vibrations are regular, and from it come the musical notes. These divisions are shown in Figure @fig-sound-tree.
 

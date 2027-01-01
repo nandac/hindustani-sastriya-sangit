@@ -30,6 +30,8 @@ The following tables provide pronunciation guides for the vowels and consonants 
 
 + Gives a Sanskrit example for the same sound.
 
+// Each table starts a page, so that neither is split
+#pagebreak(weak: true)
 == Vowel Pronunciation Table
 
 #table(
@@ -46,11 +48,13 @@ The following tables provide pronunciation guides for the vowels and consonants 
   [o], [-], [o in solution], [-],
   [ō], [ओ], [o in whole], [ō in sōma],
   [au], [औ], [ow in cow], [au in mauna],
-  [ṁ], [अं], [ṁ in haṁsa], [-],
-  [ḥ], [अः], [ḥ in duḥkha], [-],
-  [r̥], [ऋ], [r̥ in r̥ṣi], [-],
+  [ṁ], [अं], [um in hum, nasalised], [ṁ in haṁsa],
+  [ḥ], [अः], [h in aha, breathed out], [ḥ in duḥkha],
+  [r̥], [ऋ], [ri in rig], [r̥ in r̥ṣi],
 )
 
+// The whole consonant table on one page
+#pagebreak(weak: true)
 == Consonant Pronunciation Table
 
 #table(

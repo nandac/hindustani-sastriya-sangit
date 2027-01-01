@@ -2,6 +2,8 @@
 
 == Śaraṇāgati Mantra
 
+// The verse and its notation stay on one page
+#block(breakable: false)[
 ===  Ślōka
 
 tvamēva mātā ca pitā tvamēva \
@@ -60,6 +62,7 @@ tvamēva sarvaṁ mama dēva dēva
   "S/dē",
   "S/va",
 )
+]
 
 === Meaning
 

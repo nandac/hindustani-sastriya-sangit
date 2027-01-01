@@ -1,5 +1,4 @@
 #import "templates/index.typ": idx
-#import "templates/table-style.typ": header-fill
 
 #let maroon = rgb("#7b1e2b")
 #let teal = rgb("#12636b")
@@ -12,7 +11,7 @@
 
 = The Fifteen Graces (Gamak) <gamakas>
 
-_Gamak_#idx("Gamak") has no exact English equivalent, so this book calls them “graces”: the small touches, such as an oscillation, a slide or a gentle bend, that add beauty and expression to a note. Śārṅgadēva's _Saṅgīta Ratnākara_ describes fifteen _gamakas_, or ways of gracing a note, @sharngadeva_shringy[ch. 3]. The word therefore had a wider meaning then than it often has today, when Gamak usually names just one ornament, the heavy oscillation. The table below sets each of the fifteen beside its closest modern equivalent, though these matches can only be approximate, since we cannot hear how the old descriptions sounded.
+_Gamak_#idx("Gamak") has no exact English equivalent, so this book calls them “graces”: the small touches, such as an oscillation, a slide or a gentle bend, that add beauty and expression to a note. Śārṅgadēva's _Saṅgīta Ratnākara_ describes fifteen _gamakas_, or ways of gracing a note, @sharngadeva_adyar[ch. 3]. The word therefore had a wider meaning then than it often has today, when Gamak usually names just one ornament, the heavy oscillation. The table below sets each of the fifteen beside its closest modern equivalent, though these matches can only be approximate, since we cannot hear how the old descriptions sounded.
 
 #figure(
   caption: [The fifteen gamakas of the _Saṅgīta Ratnākara_ and their closest modern equivalents.],
@@ -22,7 +21,6 @@ _Gamak_#idx("Gamak") has no exact English equivalent, so this book calls them �
   columns: (auto, 1fr, auto, auto),
   align: (left + horizon, left + horizon, left + horizon, center + horizon),
   inset: (x: 10pt, y: 3.5pt),
-  fill: (_, y) => if y == 0 { header-fill } else if calc.even(y) { rgb("#fdf3e3") } else { rgb("#fffaf3") },
   table.header([*Gamaka*], [*Meaning*], [*Modern Equivalent*], [*Symbol*]),
   ..(
     ([Tiripa], [तिरिप], [A quick oscillation], [Fast gamak], "tiripa"),

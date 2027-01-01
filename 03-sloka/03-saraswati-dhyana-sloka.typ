@@ -2,6 +2,8 @@
 
 == Sarasvatī Dhyāna Ślōka
 
+// The verse and its notation stay on one page
+#block(breakable: false)[
 === Ślōka
 
 namastē śāradē dēvi sarasvati matipradē \
@@ -27,6 +29,7 @@ vasa tvaṁ mama jihvāgrē sarvavidyāpradā bhava
   "G+R/pradā",
   "S+S/bhava",
 )
+]
 
 === Meaning
 

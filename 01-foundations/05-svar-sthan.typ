@@ -123,7 +123,7 @@ Counting both the fixed and the altered notes, each octave (_saptak_#idx("Saptak
 
 === Microtones (Śruti)
 
-Between one Sā and the next lie countless pitches. Of these, tradition picks out twenty-two that a trained ear and voice can tell apart, called _śrutis_#idx("Śruti") @bharata_ghosh[ch. 28] @sharngadeva_shringy[ch. 1, sec. 3]. The seven notes are drawn from them: Sā, Ma and Pa have four śrutis each, Rē and Dha three, and Ga and Ni two. The old and the modern schools agree on these numbers, but differ on where the śuddha note sits: the old school places it on the last of its śrutis, and the modern school on the first, as Table @tab-shruti shows. Each note has its own colour there, and the deeper shade marks where the śuddha note falls. The appendix #link(<carnatic-appendix>)[Hindustani and Carnatic Notes] compares the note names of the two traditions.
+Between one Sā and the next lie countless pitches. Of these, tradition picks out twenty-two that a trained ear and voice can tell apart, called _śrutis_#idx("Śruti") @bharata_ghosh[ch. 28] @sharngadeva_adyar[ch. 1, sec. 3]. The seven notes are drawn from them: Sā, Ma and Pa have four śrutis each, Rē and Dha three, and Ga and Ni two. The old and the modern schools agree on these numbers, but differ on where the śuddha note sits: the old school places it on the last of its śrutis, and the modern school on the first, as Table @tab-shruti shows. Each note has its own colour there, and the deeper shade marks where the śuddha note falls. The appendix #link(<carnatic-appendix>)[Hindustani and Carnatic Notes] compares the note names of the two traditions.
 
 #let shrutis = (
   ([Tīvrā], "तीव्रा"), ([Kumudvatī], "कुमुद्वती"), ([Mandā], "मन्दा"), ([Chandōvatī], "छन्दोवती"),
@@ -190,6 +190,6 @@ Two notes that blend pleasingly are in _saṁvād_#idx("Saṁvād") @bharata_gho
   inset: (x: 10pt, y: 6pt),
   table.header([*Saṁvād*], [*Distance*], [*Pairs of notes*]),
   [Ṣaḍj–Ṣaḍj], [Octave], [S and #high[S], and so for every note],
-  [Ṣaḍj–Pañcam], [Fifth], [S P, #komal[R] #komal[D], R D, #komal[G] #komal[N], G N, M #high[S], P #high[R]],
+  [Ṣaḍj–Pañcam], [Fifth], [S P, #komal[R] #komal[D], R D, #komal[G] #komal[N], G N, M #high[S], #tivra[M] #high[#komal[R]], P #high[R]],
   [Ṣaḍj–Madhyam], [Fourth], [S M, #komal[R] #tivra[M], R P, #komal[G] #komal[D], G D, M #komal[N], #tivra[M] N, P #high[S]],
 )] <tab-samvad>

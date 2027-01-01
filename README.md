@@ -1,15 +1,16 @@
 # Hindustānī Śāstrīya Saṅgīt
 
-The [Typst](https://typst.app) source for *Hindustānī Śāstrīya Saṅgīt*, a book on Hindustani classical music by Nandakumar Chandrasekhar and Kedar Karat.
+The [Typst](https://typst.app) source for *Hindustānī Śāstrīya Saṅgīt*, a book on Hindustani classical music by Kedar Karat and Nandakumar Chandrasekhar.
 
 It is a written companion to lessons for beginning students of vocal or instrumental music, and a source of practice exercises for teachers. No prior knowledge of music theory or of any Indian language is needed. Indian words are transliterated using [ISO 15919](https://en.wikipedia.org/wiki/ISO_15919).
 
 ## Contents
 
-- **Foundations**: history, instruments, the twelve notes, the meanings of their names, how to read the notation, ornaments, gamakas, ṭhāṭ, rāg, tāl and how to practise
+- **Foundations**: history, sound, the twelve notes, ṭhāṭ, rāg, varṇ, ornaments, tāl, instruments, and how to practise
 - **Alaṅkār**: note pattern and combination pattern exercises
-- **Ślōka**: Guru Stuti, Sarasvatī Dhyāna Ślōka and Gaṇēśa Dhyāna Ślōka, set to svar
-- **Appendix**: pronunciation guide, glossary and index
+- **Ślōka**: Gaṇēśa Dhyāna Ślōka, Sarasvatī Dhyāna Ślōka, Guru Stuti and Śaraṇāgati Mantra, set to svar
+- **Bhajan**: Lambōdar Girijā Nandanā
+- **Appendix**: how to read the notation, pronunciation guide, the fifteen gamakas, Hindustani and Carnatic note names, glossary, bibliography and index
 
 ## Building the book
 
@@ -34,9 +35,9 @@ The book is set up for reading on screen. For double-sided printing, set `open-r
 | Path | Contents |
 | --- | --- |
 | `hindustani-sastriya-sangit.typ` | Main file: book settings and chapter order |
-| `dedication.typ`, `preface.typ`, `transliteration-note.typ` | Front matter |
+| `copyright.typ`, `dedication.typ`, `preface.typ`, `transliteration-note.typ` | Front matter |
 | `01-foundations/`, `02-alankar/`, `03-sloka/`, `04-bhajan/` | Chapters |
-| `pronunciation.typ`, `glossary.typ` | Appendices |
+| `notation.typ`, `pronunciation.typ`, `gamakas.typ`, `carnatic-notes.typ`, `glossary.typ` | Appendices |
 | `templates/` | Cover, chapter pages, colours, table style, index and notation helpers |
 | `images/` | Images used in the book |
 
@@ -90,3 +91,7 @@ Each string is a word, made of `svar/syllable` pairs separated by spaces. Use `+
 ### Index entries
 
 Mark a term where it is discussed with `#idx("Term")`, imported from `templates/index.typ`. The index at the back of the book is built from these marks.
+
+## Licence
+
+© 2026 Kedar Karat and Nandakumar Chandrasekhar. Except for the portrait in `images/swamiji.png`, the book and its source files are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). See [LICENSE](LICENSE) for the full text.

@@ -116,6 +116,6 @@ Hindustani musicians today commonly speak of seven ornaments.#footnote[The names
       [#box(image("../images/alankar/" + art + ".png", width: 3.6em, height: 2.4em, fit: "contain")) \ #text(fill: color, feel)],
     )
   }).flatten(),
-)]
+)] <tab-ornaments>
 
 Of the seven, the kaṇ-svar matters most: a simple song can do without the others, but without its grace notes it loses its character. A mīṇḍ may travel directly between two notes or take a winding path through others. An āndōlan passes through the śrutis around a note, and each rāg has its own notes that are swung in this way. Khaṭkā and murkī are close relatives: the khaṭkā is faster and more forceful, the murkī lighter and more delicate. A zamzamā strings such clusters together, running up and down the scale. Murkī and zamzamā are heard most in semi-classical forms such as _dādrā_, _ṭhumrī_ and _ṭappā_.

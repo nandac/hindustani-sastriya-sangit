@@ -23,49 +23,49 @@ The story is told here in two parts. The first traces the path shared by all Ind
     time: [c. 800 - 400 BCE],
     title: [The Upaniṣadic Period: Philosophy of Sound],
     body: [
-      The Upaniṣads#idx("Upaniṣad"), such as the _Chāndōgya_, _Br̥hadāraṇyaka_ and _Taittirīya_, explored the deeper nature of sound. They linked sound (_Śabda_) to ether (_Ākāśa_) and life force (_Prāṇa_), and regarded song (_Sāman_) as the highest form of human expression. They also gave a special place to the sacred syllable _ŌṀ_, describing it as the source of all speech @olivelle1998[esp. _Taittirīya Upaniṣad_ 2.1.1, _Chāndōgya Upaniṣad_ 1.1.1-1.1.3 and 2.23.3, and _Br̥hadāraṇyaka Upaniṣad_ 1.3.22-23] @beck1993.
+      The Upaniṣads#idx("Upaniṣad"), such as the _Chāndōgya_, _Br̥hadāraṇyaka_ and _Taittirīya_, explored the deeper nature of sound. They linked sound (_Śabda_) to space (_Ākāśa_) and life force (_Prāṇa_), and regarded chanted song (_Udgītha_) as the essence of the _Sāman_. They also gave a special place to the sacred syllable _ŌṀ_, describing it as that which holds all speech together @olivelle1998[esp. _Taittirīya Upaniṣad_ 2.1.1, _Chāndōgya Upaniṣad_ 1.1.1-1.1.3, 2.23.3 and 7.12.1, and _Br̥hadāraṇyaka Upaniṣad_ 1.3.22-23] @beck1993.
     ],
   ),
   (
     time: [c. 1st Century BCE -\ 1st Century CE],
     title: [Nārada's _Nāradīya Śikṣā_: Bridging Vēdic and Classical Scales],
     body: [
-      A treatise on pronunciation, the _Nāradīya Śikṣā_ connected Vēdic chanting with secular music. It matched the notes of the _Sāmavēda_ with the seven _svaras_ played on the flute: _Ṣaḍja_, _R̥ṣabha_, _Gāndhāra_, _Madhyama_, _Pañcama_, _Dhaivata_ and _Niṣāda_ @rowell1992.
+      A treatise on pronunciation, the _Nāradīya Śikṣā_ connected Vēdic chanting with secular music. It matched the notes of the _Sāmavēda_ with the seven _svaras_ of secular music: _Ṣaḍja_, _R̥ṣabha_, _Gāndhāra_, _Madhyama_, _Pañcama_, _Dhaivata_ and _Niṣāda_ @rowell1992.
     ],
   ),
   (
     time: [c. 200 BCE - 200 CE],
     title: [Bharata Muni's _Nāṭyaśāstra_],
     body: [
-      The _Nāṭyaśāstra_#idx("Nāṭyaśāstra") is the oldest complete treatise on the performing arts, covering drama, dance and music. In the chapters on music, Bharata described _Gāndharva_ music and its building blocks: the 22 _śrutis_#idx("Śruti") or microtones, the parent scales (_grāmas_), the scales derived from them (_mūrchanās_), the _jātis_ from which rāgas later grew, and _rasa_, the mood that music awakens @bharata_ghosh[chs. 28-33] @rowell1992.
+      The _Nāṭyaśāstra_#idx("Nāṭyaśāstra") is an early and comprehensive treatise on the performing arts, covering drama, dance and music. In the chapters on music, Bharata described _Gāndharva_ music and its building blocks: the 22 _śrutis_#idx("Śruti") or microtones, the parent scales (_grāmas_), the scales derived from them (_mūrchanās_), the _jātis_ from which rāgas later grew, and _rasa_, the mood that music awakens @bharata_ghosh[chs. 28-33] @rowell1992.
     ],
   ),
   (
     time: [c. 2nd - 4th\ Century CE],
     title: [Dattila's _Dattilam_],
     body: [
-      Unlike Bharata, Dattila concentrated on Gāndharva music and left theatre aside. The _Dattilam_ explained pitch, consonance, rhythm (tāla) and melody more clearly than before, showing that music had become a subject of study in its own right @lath1978.
+      Unlike Bharata, Dattila concentrated on Gāndharva music and left theatre aside. The _Dattilam_ set out pitch, consonance, rhythm (tāla) and melody in an orderly way, showing that music had become a subject of study in its own right @lath1978.
     ],
   ),
   (
     time: [c. 5th - 9th\ Century CE],
     title: [Mataṅga Muni's _Br̥haddēśī_: The Birth of Rāga],
     body: [
-      The _Br̥haddēśī_ marked a turning point. Mataṅga was the first to define and classify Rāga#idx("Rāg"), “that which colours the mind”. He also recorded how the _Dēśī_ music of India's regions, living and changing, was taking its place beside the old and strict _Mārga_ music @matanga1992.
+      The _Br̥haddēśī_ marked a turning point. Mataṅga was the first to define and classify Rāga#idx("Rāg"), “that which colours the mind”. He also described the _Dēśī_ music of India's regions, which people sang as they pleased @matanga1928.
     ],
   ),
   (
     time: [c. 10th - 12th\ Century CE],
     title: [Abhinavagupta's _Abhinavabhāratī_ and Sōmēśvara's _Mānasōllāsa_],
     body: [
-      Around 1000 CE, Abhinavagupta wrote a great philosophical commentary on the _Nāṭyaśāstra_ @rowell1992. Over a century later, King Sōmēśvara III compiled an encyclopaedia (1131 CE) that shows how Dēśī rāgas and _prabandha_ compositions flourished in his time @prajnanananda_hist.
+      Around 1000 CE, Abhinavagupta wrote a great philosophical commentary on the _Nāṭyaśāstra_ @rowell1992. Over a century later, King Sōmēśvara III compiled an encyclopaedia (1131 CE) that shows how Dēśī rāgas and _prabandha_ compositions flourished in his time.
     ],
   ),
   (
     time: [1210 - 1247 CE],
     title: [Śārṅgadēva's _Saṅgīta Ratnākara_],
     body: [
-      Śārṅgadēva wrote the _Saṅgīta Ratnākara_ at the Yādava court#idx("Saṅgīta Ratnākara") of Dēvagiri (modern Daulatabad, Maharashtra). It brought together many centuries of Mārga and Dēśī theory in seven chapters: Svara, Rāga, _Prakīrṇaka_, Prabandha, Tāla, _Vādya_ and _Nartana_ @sharngadeva_shringy @rowell1992.
+      Śārṅgadēva wrote the _Saṅgīta Ratnākara_ at the Yādava court#idx("Saṅgīta Ratnākara") of Dēvagiri (modern Daulatabad, Maharashtra). It brought together many centuries of Mārga and Dēśī theory in seven chapters: Svara, Rāga, _Prakīrṇaka_, Prabandha, Tāla, _Vādya_ and _Nartana_ @sharngadeva_adyar @rowell1992.
     ],
   ),
 )
@@ -132,7 +132,7 @@ From the late 13th century onwards, each tradition followed its own path. The ti
     north: (
       title: [Ahōbala's _Saṅgīta Pārijāta_],
       body: [
-        Paṇḍit Ahōbala (c. 1665) defined the positions of the twelve svaras by the lengths of the vibrating _vīṇā_ string @prajnanananda_hist.
+        Paṇḍit Ahōbala (c. 1665) defined the positions of the twelve svaras by the lengths of the vibrating _vīṇā_ string.
       ],
     ),
     south: (
@@ -168,7 +168,7 @@ From the late 13th century onwards, each tradition followed its own path. The ti
     south: (
       title: [The Tanjore Quartet and Svāti Tirunāḷ],
       body: [
-        Royal courts continued to support music. In Thanjavur, the four brothers known as the Tanjore Quartet refined forms such as the _varṇam_ and _tillānā_. In Travancore, Mahārāja Svāti Tirunāḷ, himself a composer, made his court a centre of music @pesch_companion @subramanian_tanjore.
+        Royal courts continued to support music. In Thanjavur, the four brothers known as the Tanjore Quartet refined forms such as the _varṇam_ and _tillānā_. In Travancore, Mahārāja Svāti Tirunāḷ, himself a composer, made his court a centre of music @pesch_companion.
       ],
     ),
   ),
@@ -177,13 +177,13 @@ From the late 13th century onwards, each tradition followed its own path. The ti
     north: (
       title: [Bhatkhande and Paluskar],
       body: [
-        Two reformers brought Hindustani music from the royal courts to the public. Paṇḍit V. N. Bhatkhande arranged the rāgs into ten Ṭhāṭs#idx("Ṭhāṭ") and published notated compositions in the _Kramik Pustak Mālikā_. Paṇḍit V. D. Paluskar founded the Gāndharva Mahāvidyālaya music schools and introduced public ticketed concerts @bakhle2005.
+        Two reformers brought Hindustani music from the royal courts to the public. Paṇḍit V. N. Bhatkhande arranged the rāgs into ten Ṭhāṭs#idx("Ṭhāṭ") and published notated compositions in the _Kramik Pustak Mālikā_. Paṇḍit V. D. Paluskar founded the Gāndharva Mahāvidyālaya music schools and was among the first to hold public ticketed concerts @bakhle2005.
       ],
     ),
     south: (
       title: [_Sabhās_ and the Concert Format],
       body: [
-        Music gradually moved from the courts to the city. Music societies, called _sabhās_, organised public concerts, and Ariyakudi Ramanuja Iyengar gave the concert (_kaccēri_) the format it largely follows today @subramanian_tanjore @weidman_singing. Subbarama Dikshitar preserved many older compositions by publishing them in notation (1904) @subbarama_ssp.
+        Music gradually moved from the courts to the city. Music societies, called _sabhās_, organised public concerts, and Ariyakudi Ramanuja Iyengar gave the concert (_kaccēri_) the format it largely follows today @pesch_companion @weidman_singing. Subbarama Dikshitar preserved many older compositions by publishing them in notation (1904) @subbarama_ssp.
       ],
     ),
   ),
@@ -198,7 +198,7 @@ From the late 13th century onwards, each tradition followed its own path. The ti
     south: (
       title: [Global Reach],
       body: [
-        Masters such as M. S. Subbulakshmi likewise carried Carnatic music to audiences across the world @wade_music @sambamoorthy_hist.
+        Masters such as M. S. Subbulakshmi likewise carried Carnatic music to audiences across the world @wade_music.
       ],
     ),
   ),

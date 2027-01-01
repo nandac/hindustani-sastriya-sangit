@@ -2,7 +2,7 @@
 
 == Melodic Framework (Rāg)
 
-A _rāg_#idx("Rāg") is a group of notes that together form a melodic framework with its own mood, nature and personality. The word comes from the Sanskrit _rañj_, to colour: a rāg should colour the mind @wade_music[ch. 3].
+A _rāg_#idx("Rāg") is a group of notes that together form a melodic framework with its own mood, nature and personality.
 
 A rāg is shaped by the following rules, though some are applied more strictly than others:
 
